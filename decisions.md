@@ -306,3 +306,7 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
   `db/gameday.db` otherwise, so the Stage 1 version keeps working. One connection pool per app (`st.cache_resource`),
   at most 2 connections, because the class server is shared.
 - The workflow scripts still write to the local SQLite database; the cloud gets a copy after approval.
+- Result (2026-12-02): live at https://group8-dashboard.streamlit.app/, reading the class database. The copy first
+  failed (the class server requires a primary key on every table); fixed by adding a row-number key `_row`.
+  Checked signed out with the Chrome DevTools MCP server: all 6 pages, Miami figures match the run
+  (`work/screenshots/cloud_app_2026-12-02.png`). Commits use a GitHub noreply address, so no personal email is public.

@@ -248,7 +248,23 @@ records either way (section 4).
 
 ## 7. Bonus: cloud
 
-Not attempted. The app and database run locally (D5).
+**Live app: https://group8-dashboard.streamlit.app/** (code: https://github.com/JaydenPreiser/group8-dashboard).
+
+- **Hosted** on Streamlit Community Cloud from a public GitHub repository. The database password is only in
+  Streamlit's Secrets settings and in our local `.env` / `.streamlit/secrets.toml`, which are in `.gitignore`;
+  before the first push we listed all 143 files and scanned them for keys and passwords (none found).
+- **Reads the class MySQL database.** `scripts/sync_to_cloud.py` copied our 14 tables (4,441 rows) after Jayden's
+  yes; the first try was refused because the class server requires a primary key on every table, so each table
+  now has a row-number key `_row` that the dashboard ignores. The sidebar says "Data: class cloud database".
+- **Checked** on 2 Dec 2026 with the Chrome DevTools MCP server in a fresh, signed-out browser: all 6 pages load
+  from the class database, and the Miami figures match the run (27,329 fans, 60,510 items, 305 workers,
+  9.8-min longest line). The only console errors are from Streamlit's hosting (signed-out user details, the tab icon).
+- **Approve is view-only online** (D22): an approval there would only change a temporary copy on Streamlit's
+  server. The manager approves on the planning laptop; then the copy script runs after a person says yes.
+
+![The live app, signed out](../screenshots/cloud_app_2026-12-02.png)
+
+*The live app at group8-dashboard.streamlit.app, opened signed out, reading the class database.*
 
 ---
 
@@ -259,7 +275,8 @@ Not attempted. The app and database run locally (D5).
   - write the scripts, the generator, the agent and skill files, and the dashboard, from our instructions and decisions;
   - run the `/plan-game` workflow, in which four Claude subagents (forecast, food, staff, checker) did the planning
     steps described in section 3;
-  - test the dashboard through the Chrome DevTools MCP server.
+  - test the dashboard through the Chrome DevTools MCP server;
+  - set up the cloud bonus (database copy, dashboard changes, GitHub push and the live-app check), each write after our yes.
 - **Decisions were ours.** They are recorded in `decisions.md`, with who decided each one. Where Claude proposed
   something, the entry says so (e.g. D16). Where we overruled or corrected an agent, it is listed under "Times we
   overruled or corrected an agent".
