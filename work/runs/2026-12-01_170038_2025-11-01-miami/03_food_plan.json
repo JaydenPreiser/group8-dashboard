@@ -1,0 +1,256 @@
+{
+  "totals": {
+    "fans_in_seats": 27329,
+    "order_units": 60510,
+    "order_cost": 104527.0,
+    "expected_revenue": 320645.91,
+    "expected_waste_units": 1504,
+    "expected_waste_cost": 3406.52,
+    "items_over_10pct_sellout_risk": 17,
+    "expected_spend_per_fan": 11.73
+  },
+  "per_fan_rate": {
+    "BBQSAND": 0.0494,
+    "BEER": 0.2774,
+    "CANDY": 0.0452,
+    "HOTDOG": 0.1658,
+    "ICEPOP": 0.0294,
+    "NACHOS": 0.0953,
+    "POPCORN": 0.0699,
+    "PREMBEER": 0.0711,
+    "PRETZEL": 0.0764,
+    "SODA": 0.3324,
+    "SPORTS": 0.0682,
+    "TACOS": 0.0412,
+    "WATER": 0.3397
+  },
+  "item_effects_per_unit": {
+    "BBQSAND": {
+      "heat": -0.0038,
+      "cold": 0.0091,
+      "early": -0.0113,
+      "night": 0.0064,
+      "rain": 0.0014,
+      "acc": 0.0081,
+      "rival": -0.0003
+    },
+    "BEER": {
+      "heat": 0.0403,
+      "cold": -0.0505,
+      "early": -0.0922,
+      "night": 0.0597,
+      "rain": -0.0376,
+      "acc": 0.0327,
+      "rival": 0.032
+    },
+    "CANDY": {
+      "heat": 0.0002,
+      "cold": -0.0015,
+      "early": -0.0006,
+      "night": 0.0005,
+      "rain": -0.0035,
+      "acc": 0.0052,
+      "rival": 0.0024
+    },
+    "HOTDOG": {
+      "heat": -0.0208,
+      "cold": 0.0292,
+      "early": -0.0274,
+      "night": 0.0351,
+      "rain": 0.0024,
+      "acc": 0.0099,
+      "rival": 0.0052
+    },
+    "ICEPOP": {
+      "heat": 0.0263,
+      "cold": -0.0056,
+      "early": -0.0027,
+      "night": -0.0002,
+      "rain": -0.0052,
+      "acc": -0.0006,
+      "rival": -0.0002
+    },
+    "NACHOS": {
+      "heat": -0.0082,
+      "cold": 0.0187,
+      "early": -0.0154,
+      "night": 0.016,
+      "rain": -0.0053,
+      "acc": 0.0089,
+      "rival": 0.0021
+    },
+    "POPCORN": {
+      "heat": -0.001,
+      "cold": -0.0019,
+      "early": 0.0019,
+      "night": 0.0018,
+      "rain": -0.0047,
+      "acc": 0.0069,
+      "rival": -0.0009
+    },
+    "PREMBEER": {
+      "heat": 0.0078,
+      "cold": -0.0142,
+      "early": -0.0219,
+      "night": 0.0157,
+      "rain": -0.0117,
+      "acc": 0.0101,
+      "rival": 0.0132
+    },
+    "PRETZEL": {
+      "heat": -0.0071,
+      "cold": 0.0145,
+      "early": -0.0128,
+      "night": 0.0141,
+      "rain": -0.0001,
+      "acc": 0.0087,
+      "rival": -0.0009
+    },
+    "SODA": {
+      "heat": 0.0563,
+      "cold": -0.0033,
+      "early": -0.0034,
+      "night": 0.0008,
+      "rain": -0.0388,
+      "acc": 0.0275,
+      "rival": 0.004
+    },
+    "SPORTS": {
+      "heat": 0.0268,
+      "cold": -0.001,
+      "early": -0.0028,
+      "night": -0.0013,
+      "rain": -0.0098,
+      "acc": 0.0081,
+      "rival": 0.0012
+    },
+    "TACOS": {
+      "heat": -0.0033,
+      "cold": 0.0082,
+      "early": -0.0072,
+      "night": 0.0065,
+      "rain": -0.0,
+      "acc": 0.0081,
+      "rival": 0.0002
+    },
+    "WATER": {
+      "heat": 0.1158,
+      "cold": -0.0012,
+      "early": 0.0161,
+      "night": 0.0075,
+      "rain": -0.0417,
+      "acc": 0.0239,
+      "rival": 0.011
+    }
+  },
+  "adjustments": {
+    "BBQSAND": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "BEER": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "CANDY": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "HOTDOG": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "ICEPOP": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "NACHOS": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "POPCORN": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "PREMBEER": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "PRETZEL": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "SODA": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "SPORTS": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "TACOS": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    },
+    "WATER": {
+      "factor": 1.1,
+      "reason": "Manager (Jayden) asked for +10% on every item to match the staff buffer for a possible Homecoming crowd (checker W5)"
+    }
+  },
+  "by_item": {
+    "BBQSAND": {
+      "expected_demand": 1484,
+      "order_units": 1590
+    },
+    "BEER": {
+      "expected_demand": 8338,
+      "order_units": 10450
+    },
+    "CANDY": {
+      "expected_demand": 1358,
+      "order_units": 1730
+    },
+    "HOTDOG": {
+      "expected_demand": 4984,
+      "order_units": 5420
+    },
+    "ICEPOP": {
+      "expected_demand": 882,
+      "order_units": 1140
+    },
+    "NACHOS": {
+      "expected_demand": 2863,
+      "order_units": 3130
+    },
+    "POPCORN": {
+      "expected_demand": 2101,
+      "order_units": 2680
+    },
+    "PREMBEER": {
+      "expected_demand": 2139,
+      "order_units": 2700
+    },
+    "PRETZEL": {
+      "expected_demand": 2295,
+      "order_units": 2520
+    },
+    "SODA": {
+      "expected_demand": 9993,
+      "order_units": 12450
+    },
+    "SPORTS": {
+      "expected_demand": 2050,
+      "order_units": 2610
+    },
+    "TACOS": {
+      "expected_demand": 1239,
+      "order_units": 1330
+    },
+    "WATER": {
+      "expected_demand": 10212,
+      "order_units": 12760
+    }
+  },
+  "history_games": 61,
+  "stand_share_games": 8
+}

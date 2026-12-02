@@ -1,0 +1,14 @@
+game_id,game_date,opponent,flag,detail,source_file
+401404078,2022-09-24,TCU,over_capacity,"Reported 35,569 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401635563,2024-09-28,Florida State,over_capacity,"Reported 34,879 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401635627,2024-11-02,Pittsburgh,over_capacity,"Reported 34,648 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401635580,2024-11-16,Boston College,over_capacity,"Reported 34,438 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401754525,2025-09-06,Baylor,over_capacity,"Reported 34,852 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401754555,2025-10-04,Syracuse,over_capacity,"Reported 34,845 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401754581,2025-11-01,Miami,over_capacity,"Reported 35,074 > 33,200 seats. Kept: counts tickets, not seats.",cfbd_games_2026-12-01.json
+401520172,2023-09-02,Louisiana Tech,duplicate_attendance_verified,"Verified 2026-12-01 against box scores: both games reported 21,490.",cfbd_games_2026-12-01.json
+401531435,2023-11-25,Navy,duplicate_attendance_verified,"Verified 2026-12-01 against box scores: both games reported 21,490.",cfbd_games_2026-12-01.json
+401212485,2020-09-26,Stephen F. Austin,excluded,Left out of training: covid_2020 (decisions.md D9).,cfbd_games_2026-12-01.json
+401212486,2020-10-03,Memphis,excluded,Left out of training: covid_2020 (decisions.md D9).,cfbd_games_2026-12-01.json
+401212488,2020-10-24,Cincinnati,excluded,Left out of training: covid_2020 (decisions.md D9).,cfbd_games_2026-12-01.json
+401212489,2020-10-31,Navy,excluded,Left out of training: covid_2020 (decisions.md D9).,cfbd_games_2026-12-01.json

@@ -1,0 +1,9 @@
+{
+  "run_id": "2026-12-01_162934_broken-game-week",
+  "input_file": "work\\tests\\broken_game_week.csv",
+  "started": "2026-12-01T16:29:34",
+  "status": "stopped",
+  "game": null,
+  "cutoff_date": null,
+  "checker_round": 0
+}

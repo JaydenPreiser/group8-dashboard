@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="640" viewBox="0 0 1420 640" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f2a44"/>
+    </marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c07a12"/>
+    </marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#6b7785"/>
+    </marker>
+  </defs>
+  <rect width="1420" height="640" fill="#ffffff"/>
+
+  <text x="30" y="42" font-size="24" font-weight="700" fill="#1f2a44">Game-Day Planner for Ford Stadium: how one run works</text>
+  <text x="30" y="66" font-size="14" fill="#55606e">One command plans food orders and stand staff for one SMU home game, a week ahead. A person approves before anything is saved.</text>
+
+  <!-- raw file -->
+  <rect x="30" y="180" width="150" height="95" rx="8" fill="#f4f6f9" stroke="#1f2a44" stroke-width="1.5"/>
+  <text x="105" y="205" font-size="14" font-weight="700" fill="#1f2a44" text-anchor="middle">New game-week file</text>
+  <text x="105" y="226" font-size="11" fill="#1f2a44" text-anchor="middle" font-family="Consolas, monospace">data/raw/game_week_</text>
+  <text x="105" y="241" font-size="11" fill="#1f2a44" text-anchor="middle" font-family="Consolas, monospace">&lt;date&gt;_&lt;opponent&gt;.csv</text>
+  <text x="105" y="262" font-size="11" fill="#55606e" text-anchor="middle">what the manager knows</text>
+  <line x1="180" y1="227" x2="207" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- plan-game panel -->
+  <rect x="210" y="92" width="800" height="275" rx="12" fill="#eef6f6" stroke="#0f6b6b" stroke-width="2"/>
+  <text x="226" y="117" font-size="16" font-weight="700" fill="#0f6b6b">/plan-game  <tspan font-size="12" font-weight="400" fill="#55606e">(skill: .claude/skills/plan-game/SKILL.md, run by the main Claude Code session)</tspan></text>
+  <text x="226" y="135" font-size="12" fill="#55606e">Scripts make every number. Agents run them, explain them, and may adjust only through script flags, within limits, with a written reason.</text>
+
+  <path d="M915 180 C915 162 905 160 890 160 L625 160 C610 160 605 165 605 177" fill="none" stroke="#c07a12" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#o)"/>
+  <text x="760" y="155" font-size="11" fill="#c07a12" text-anchor="middle" font-weight="600">conflicts go back to their owner (food or staff), at most 3 rounds</text>
+
+  <g font-size="12" text-anchor="middle">
+    <rect x="225" y="180" width="140" height="95" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+    <text x="295" y="202" font-weight="700" font-size="13" fill="#1f2a44">1 Input check</text>
+    <text x="295" y="220" fill="#1f2a44" font-family="Consolas, monospace" font-size="11">plan_prepare.py</text>
+    <text x="295" y="240" fill="#55606e">stops on bad values</text>
+    <text x="295" y="256" fill="#55606e">or planted text</text>
+
+    <rect x="380" y="180" width="140" height="95" rx="8" fill="#0f6b6b"/>
+    <text x="450" y="202" font-weight="700" font-size="13" fill="#ffffff">2 forecast-agent</text>
+    <text x="450" y="220" fill="#d9eeee" font-family="Consolas, monospace" font-size="11">forecast.py</text>
+    <text x="450" y="240" fill="#ffffff">fans in seats =</text>
+    <text x="450" y="256" fill="#ffffff">tickets × show rate</text>
+
+    <rect x="535" y="180" width="140" height="95" rx="8" fill="#0f6b6b"/>
+    <text x="605" y="202" font-weight="700" font-size="13" fill="#ffffff">3 food-agent</text>
+    <text x="605" y="220" fill="#d9eeee" font-family="Consolas, monospace" font-size="11">food_plan.py</text>
+    <text x="605" y="240" fill="#ffffff">units to order,</text>
+    <text x="605" y="256" fill="#ffffff">per stand and item</text>
+
+    <rect x="690" y="180" width="140" height="95" rx="8" fill="#0f6b6b"/>
+    <text x="760" y="202" font-weight="700" font-size="13" fill="#ffffff">4 staff-agent</text>
+    <text x="760" y="220" fill="#d9eeee" font-family="Consolas, monospace" font-size="11">staff_plan.py</text>
+    <text x="760" y="240" fill="#ffffff">workers per stand,</text>
+    <text x="760" y="256" fill="#ffffff">10-min line target</text>
+
+    <rect x="845" y="180" width="140" height="95" rx="8" fill="#1f2a44"/>
+    <text x="915" y="202" font-weight="700" font-size="13" fill="#ffffff">5 plan-checker</text>
+    <text x="915" y="220" fill="#cfd6e2" font-family="Consolas, monospace" font-size="11">check_plan.py</text>
+    <text x="915" y="240" fill="#ffffff">+ its own review:</text>
+    <text x="915" y="256" fill="#ffffff">notes vs numbers</text>
+  </g>
+  <line x1="365" y1="227" x2="378" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="520" y1="227" x2="533" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="675" y1="227" x2="688" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="830" y1="227" x2="843" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="225" y="292" width="760" height="58" rx="6" fill="#ffffff" stroke="#9aa5b1" stroke-dasharray="4 3"/>
+  <text x="605" y="314" font-size="12" fill="#1f2a44" text-anchor="middle">Every step appends to <tspan font-family="Consolas, monospace">work/runs/&lt;run id&gt;/log.md</tspan> and saves its output next to it (01_input_check.json … 05_check_round&lt;N&gt;_review.md)</text>
+  <text x="605" y="334" font-size="11.5" fill="#55606e" text-anchor="middle">Planners see only games before the one being planned. They never open generator/, data/ or the database themselves.</text>
+
+  <!-- manager -->
+  <line x1="1010" y1="227" x2="1033" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="1035" y="180" width="150" height="95" rx="8" fill="#fbeedd" stroke="#c07a12" stroke-width="2"/>
+  <g font-size="12" text-anchor="middle">
+    <text x="1110" y="202" font-weight="700" font-size="13" fill="#7a4a06">6 Manager decides</text>
+    <text x="1110" y="222" fill="#7a4a06">a person approves</text>
+    <text x="1110" y="238" fill="#7a4a06">or rejects</text>
+    <text x="1110" y="258" fill="#7a4a06" font-family="Consolas, monospace" font-size="11">approve_plan.py</text>
+  </g>
+  <line x1="1185" y1="227" x2="1223" y2="227" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <text x="1204" y="218" font-size="10" fill="#55606e" text-anchor="middle">on yes</text>
+
+  <!-- database -->
+  <path d="M1225 190 L1225 290 A80 15 0 0 0 1385 290 L1385 190" fill="#e3eff0" stroke="#1f2a44" stroke-width="1.5"/>
+  <ellipse cx="1305" cy="190" rx="80" ry="15" fill="#f4f9f9" stroke="#1f2a44" stroke-width="1.5"/>
+  <g font-size="12" text-anchor="middle" fill="#1f2a44">
+    <text x="1305" y="228" font-weight="700" font-size="14">SQLite</text>
+    <text x="1305" y="246" font-family="Consolas, monospace" font-size="11">db/gameday.db</text>
+    <text x="1305" y="264" font-size="11">history + plans, plan_food,</text>
+    <text x="1305" y="279" font-size="11">plan_staff, plan_scores</text>
+  </g>
+
+  <!-- history read by scripts (dashed) -->
+  <path d="M1265 302 L1265 385 L605 385 L605 370" fill="none" stroke="#6b7785" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#g)"/>
+  <text x="935" y="379" font-size="11" fill="#55606e" text-anchor="middle">the scripts read history from the database, cut off before the game date</text>
+
+  <!-- load line -->
+  <path d="M550 430 L550 405 L1345 405 L1345 304" fill="none" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <text x="770" y="400" font-size="11" fill="#1f2a44" text-anchor="middle">load once: 67 games, 3,551 sales rows, 536 shifts, gate scans</text>
+
+  <!-- DB -> dashboard -->
+  <line x1="1372" y1="300" x2="1372" y2="428" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- bottom row: data -->
+  <rect x="30" y="430" width="205" height="125" rx="8" fill="#f4f6f9" stroke="#1f2a44" stroke-width="1.5"/>
+  <g font-size="11.5" fill="#1f2a44">
+    <text x="42" y="452" font-weight="700" font-size="13">Data sources</text>
+    <text x="42" y="473">CollegeFootballData.com:</text>
+    <text x="42" y="488" fill="#55606e">games, reported attendance</text>
+    <text x="42" y="507">Open-Meteo: Dallas weather</text>
+    <text x="42" y="526">generator/ (hidden from agents):</text>
+    <text x="42" y="541" fill="#55606e">sales, shifts, gate scans</text>
+  </g>
+  <line x1="235" y1="485" x2="258" y2="485" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="260" y="445" width="150" height="85" rx="8" fill="#f4f6f9" stroke="#1f2a44" stroke-width="1.5"/>
+  <g font-size="12" text-anchor="middle" fill="#1f2a44">
+    <text x="335" y="470" font-weight="700" font-family="Consolas, monospace" font-size="13">data/raw/</text>
+    <text x="335" y="492" fill="#55606e">never edited;</text>
+    <text x="335" y="508" fill="#55606e">dated file names</text>
+  </g>
+  <line x1="410" y1="485" x2="438" y2="485" stroke="#1f2a44" stroke-width="2" marker-end="url(#a)"/>
+  <rect x="440" y="430" width="220" height="110" rx="8" fill="#ffffff" stroke="#1f2a44" stroke-width="1.5"/>
+  <g font-size="11.5" text-anchor="middle" fill="#1f2a44">
+    <text x="550" y="453" font-weight="700" font-size="13">Clean and load</text>
+    <text x="550" y="471" font-family="Consolas, monospace" font-size="10.5">clean_games.py, load_history.py</text>
+    <text x="550" y="492" fill="#55606e">stop on blank, negative or</text>
+    <text x="550" y="507" fill="#55606e">impossible values (file, row, field);</text>
+    <text x="550" y="522" fill="#55606e">all-or-nothing load</text>
+  </g>
+
+  <!-- score -->
+  <rect x="695" y="430" width="275" height="110" rx="8" fill="#ffffff" stroke="#9aa5b1" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <g font-size="11.5" text-anchor="middle" fill="#1f2a44">
+    <text x="832" y="453" font-weight="700" font-size="13">7 Score (only after the decision)</text>
+    <text x="832" y="471" font-family="Consolas, monospace" font-size="10.5">generator/score_plan.py</text>
+    <text x="832" y="492" fill="#55606e">our plan vs the old manager's,</text>
+    <text x="832" y="507" fill="#55606e">against what really happened</text>
+    <text x="832" y="522" fill="#55606e">→ 07_score.md, table plan_scores</text>
+  </g>
+
+  <!-- MCP -->
+  <rect x="1000" y="430" width="195" height="110" rx="8" fill="#ffffff" stroke="#0f6b6b" stroke-width="2"/>
+  <g font-size="11.5" text-anchor="middle" fill="#1f2a44">
+    <text x="1097" y="453" font-weight="700" font-size="13" fill="#0f6b6b">8 Chrome DevTools MCP</text>
+    <text x="1097" y="473" fill="#55606e">opens the dashboard,</text>
+    <text x="1097" y="489" fill="#55606e">takes a screenshot,</text>
+    <text x="1097" y="505" fill="#55606e">lists console errors,</text>
+    <text x="1097" y="521" fill="#55606e">checks figures match the run</text>
+  </g>
+  <line x1="1195" y1="485" x2="1223" y2="485" stroke="#0f6b6b" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- dashboard -->
+  <rect x="1225" y="430" width="160" height="110" rx="8" fill="#1f2a44"/>
+  <g font-size="11.5" text-anchor="middle" fill="#ffffff">
+    <text x="1305" y="453" font-weight="700" font-size="13">Dashboard</text>
+    <text x="1305" y="471" font-family="Consolas, monospace" font-size="10.5" fill="#cfd6e2">app/app.py (Streamlit)</text>
+    <text x="1305" y="492">plan first, then</text>
+    <text x="1305" y="507">forecast, food, staff,</text>
+    <text x="1305" y="522">approve, results</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="12" fill="#1f2a44">
+    <rect x="30" y="588" width="16" height="16" rx="3" fill="#0f6b6b"/><text x="54" y="601">planning agent</text>
+    <rect x="170" y="588" width="16" height="16" rx="3" fill="#1f2a44"/><text x="194" y="601">checker agent / dashboard</text>
+    <rect x="370" y="588" width="16" height="16" rx="3" fill="#fbeedd" stroke="#c07a12"/><text x="394" y="601">a person</text>
+    <rect x="470" y="588" width="16" height="16" rx="3" fill="#ffffff" stroke="#1f2a44"/><text x="494" y="601">script or data</text>
+    <text x="1385" y="601" text-anchor="end" fill="#55606e" font-size="11">Group 8 · Rinor Halili &amp; Jayden Preiser · ITOM 4336</text>
+  </g>
+</svg>

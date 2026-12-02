@@ -1,0 +1,20 @@
+{
+  "file": "data\\raw\\game_week_2025-11-01_miami.csv",
+  "problems": [],
+  "game": {
+    "game_date": "2025-11-01",
+    "day_of_week": "Saturday",
+    "kickoff_local": "11:00",
+    "opponent": "Miami",
+    "opponent_conference": "ACC",
+    "opponent_division": "FBS",
+    "conference_game": true,
+    "acc_season": true,
+    "special_event": "Homecoming",
+    "forecast_made_on": "2025-10-25",
+    "forecast_temp_kickoff_f": "62",
+    "forecast_feels_like_max_f": "70",
+    "forecast_rain_chance_pct": "16",
+    "forecast_wind_mph_max": "0"
+  }
+}

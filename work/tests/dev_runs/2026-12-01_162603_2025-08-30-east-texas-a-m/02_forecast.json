@@ -1,0 +1,252 @@
+{
+  "game": {
+    "game_date": "2025-08-30",
+    "opponent": "East Texas A&M",
+    "kickoff_local": "20:00",
+    "special_event": ""
+  },
+  "history_used": {
+    "games": 57,
+    "first": "2015-09-04",
+    "last": "2024-11-30",
+    "cutoff": "2025-08-30"
+  },
+  "forecast": {
+    "reported_attendance": 31618,
+    "show_rate": 0.773,
+    "fans_in_seats": 24435,
+    "fans_in_seats_80pct_range": [
+      19742,
+      29128
+    ],
+    "fans_uncertainty_sd": 3662
+  },
+  "baseline": {
+    "reported_attendance": 30473,
+    "rule": "average of 2024 season games of the same type (non-conference)",
+    "prev_season_used": 2024
+  },
+  "features": {
+    "acc": 1.0,
+    "fcs": 1.0,
+    "conference": 0.0,
+    "rival": 0.0,
+    "early": 0.0,
+    "night": 1.0,
+    "heat": 0.3,
+    "cold": 0.0,
+    "rain": 0.0
+  },
+  "attendance_effects_per_unit": {
+    "acc": 10162.9359,
+    "fcs": -416.2975,
+    "conference": 2739.637,
+    "rival": 4935.2835,
+    "early": 1772.6677,
+    "night": 2296.7055,
+    "heat": 1316.2595,
+    "cold": -3839.1124,
+    "rain": -1659.1646,
+    "prev_avg": 0.0579
+  },
+  "show_rate_effects_per_unit": {
+    "acc": 0.0319,
+    "fcs": -0.0574,
+    "conference": -0.004,
+    "rival": 0.0406,
+    "early": -0.0379,
+    "night": 0.0001,
+    "heat": -0.0202,
+    "cold": 0.0058,
+    "rain": -0.0583
+  },
+  "backtest": {
+    "games_tested": 13,
+    "seasons": [
+      2023,
+      2024
+    ],
+    "attendance_mae_model": 3380,
+    "attendance_mae_baseline": 7008,
+    "fans_mae_model": 3238,
+    "fans_mae_baseline": 6569,
+    "fans_rmse_model": 3662,
+    "model_beats_baseline": true
+  },
+  "backtest_games": [
+    {
+      "game_date": "2023-09-02",
+      "opponent": "Louisiana Tech",
+      "actual_attendance": 21490,
+      "model_attendance": 23236,
+      "baseline_attendance": 31039,
+      "actual_fans": 15558,
+      "model_fans": 16964,
+      "baseline_fans": 24220
+    },
+    {
+      "game_date": "2023-09-16",
+      "opponent": "Prairie View A&M",
+      "actual_attendance": 24489,
+      "model_attendance": 22302,
+      "baseline_attendance": 31039,
+      "actual_fans": 18861,
+      "model_fans": 16293,
+      "baseline_fans": 24181
+    },
+    {
+      "game_date": "2023-09-30",
+      "opponent": "Charlotte",
+      "actual_attendance": 25385,
+      "model_attendance": 25737,
+      "baseline_attendance": 21937,
+      "actual_fans": 20048,
+      "model_fans": 20065,
+      "baseline_fans": 17086
+    },
+    {
+      "game_date": "2023-10-28",
+      "opponent": "Tulsa",
+      "actual_attendance": 20800,
+      "model_attendance": 23858,
+      "baseline_attendance": 21937,
+      "actual_fans": 15618,
+      "model_fans": 18054,
+      "baseline_fans": 17091
+    },
+    {
+      "game_date": "2023-11-10",
+      "opponent": "North Texas",
+      "actual_attendance": 22043,
+      "model_attendance": 29653,
+      "baseline_attendance": 21937,
+      "actual_fans": 18794,
+      "model_fans": 24658,
+      "baseline_fans": 17078
+    },
+    {
+      "game_date": "2023-11-25",
+      "opponent": "Navy",
+      "actual_attendance": 21490,
+      "model_attendance": 20935,
+      "baseline_attendance": 21937,
+      "actual_fans": 17493,
+      "model_fans": 15854,
+      "baseline_fans": 17112
+    },
+    {
+      "game_date": "2024-08-31",
+      "opponent": "Houston Christian",
+      "actual_attendance": 27080,
+      "model_attendance": 22303,
+      "baseline_attendance": 22990,
+      "actual_fans": 19435,
+      "model_fans": 16460,
+      "baseline_fans": 17948
+    },
+    {
+      "game_date": "2024-09-06",
+      "opponent": "BYU",
+      "actual_attendance": 31172,
+      "model_attendance": 26751,
+      "baseline_attendance": 22990,
+      "actual_fans": 25344,
+      "model_fans": 20603,
+      "baseline_fans": 17920
+    },
+    {
+      "game_date": "2024-09-21",
+      "opponent": "TCU",
+      "actual_attendance": 33168,
+      "model_attendance": 32444,
+      "baseline_attendance": 22990,
+      "actual_fans": 28478,
+      "model_fans": 26095,
+      "baseline_fans": 17934
+    },
+    {
+      "game_date": "2024-09-28",
+      "opponent": "Florida State",
+      "actual_attendance": 34879,
+      "model_attendance": 30184,
+      "baseline_attendance": 22430,
+      "actual_fans": 29170,
+      "model_fans": 24619,
+      "baseline_fans": 17531
+    },
+    {
+      "game_date": "2024-11-02",
+      "opponent": "Pittsburgh",
+      "actual_attendance": 34648,
+      "model_attendance": 31777,
+      "baseline_attendance": 22430,
+      "actual_fans": 29163,
+      "model_fans": 26143,
+      "baseline_fans": 17553
+    },
+    {
+      "game_date": "2024-11-16",
+      "opponent": "Boston College",
+      "actual_attendance": 34438,
+      "model_attendance": 29368,
+      "baseline_attendance": 22430,
+      "actual_fans": 28786,
+      "model_fans": 24204,
+      "baseline_fans": 17578
+    },
+    {
+      "game_date": "2024-11-30",
+      "opponent": "California",
+      "actual_attendance": 33178,
+      "model_attendance": 27310,
+      "baseline_attendance": 22430,
+      "actual_fans": 28565,
+      "model_fans": 22653,
+      "baseline_fans": 17598
+    }
+  ],
+  "similar_past_games": [
+    {
+      "game_date": "2024-08-31",
+      "opponent": "Houston Christian",
+      "kickoff_local": "2024-08-31 19:00",
+      "feels_like_f_max": 88.3,
+      "reported_attendance": 27080,
+      "scanned_fans": 19435
+    },
+    {
+      "game_date": "2015-09-26",
+      "opponent": "James Madison",
+      "kickoff_local": "2015-09-26 18:00",
+      "feels_like_f_max": 84.1,
+      "reported_attendance": 22314,
+      "scanned_fans": 16435
+    },
+    {
+      "game_date": "2022-09-10",
+      "opponent": "Lamar",
+      "kickoff_local": "2022-09-10 18:00",
+      "feels_like_f_max": 85.9,
+      "reported_attendance": 26509,
+      "scanned_fans": 20099
+    },
+    {
+      "game_date": "2018-09-29",
+      "opponent": "Houston Christian",
+      "kickoff_local": "2018-09-29 18:00",
+      "feels_like_f_max": 78.8,
+      "reported_attendance": 18983,
+      "scanned_fans": 13702
+    },
+    {
+      "game_date": "2024-09-06",
+      "opponent": "BYU",
+      "kickoff_local": "2024-09-06 18:00",
+      "feels_like_f_max": 88.1,
+      "reported_attendance": 31172,
+      "scanned_fans": 25344
+    }
+  ],
+  "adjustments": {},
+  "not_in_model": []
+}

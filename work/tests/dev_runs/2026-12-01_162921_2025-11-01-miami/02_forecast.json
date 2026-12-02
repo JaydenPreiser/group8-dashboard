@@ -1,0 +1,234 @@
+{
+  "game": {
+    "game_date": "2025-11-01",
+    "opponent": "Miami",
+    "kickoff_local": "11:00",
+    "special_event": "Homecoming"
+  },
+  "history_used": {
+    "games": 61,
+    "first": "2015-09-04",
+    "last": "2025-10-11",
+    "cutoff": "2025-11-01"
+  },
+  "forecast": {
+    "reported_attendance": 33948,
+    "show_rate": 0.805,
+    "fans_in_seats": 27329,
+    "fans_in_seats_80pct_range": [
+      22472,
+      32186
+    ],
+    "fans_uncertainty_sd": 3790
+  },
+  "baseline": {
+    "reported_attendance": 34286,
+    "rule": "average of 2024 season games of the same type (conference)",
+    "prev_season_used": 2024
+  },
+  "features": {
+    "acc": 1.0,
+    "fcs": 0.0,
+    "conference": 1.0,
+    "rival": 0.0,
+    "early": 1.0,
+    "night": 0.0,
+    "heat": 0.0,
+    "cold": 0.0,
+    "rain": 0.0
+  },
+  "attendance_effects_per_unit": {
+    "acc": 9950.8813,
+    "fcs": -888.9003,
+    "conference": 1478.6571,
+    "rival": 4415.9424,
+    "early": 1314.2322,
+    "night": 1978.3942,
+    "heat": 685.0168,
+    "cold": -3829.8005,
+    "rain": -1676.8027,
+    "prev_avg": 0.1053
+  },
+  "show_rate_effects_per_unit": {
+    "acc": 0.0389,
+    "fcs": -0.0592,
+    "conference": -0.0098,
+    "rival": 0.0373,
+    "early": -0.0331,
+    "night": -0.0002,
+    "heat": -0.0224,
+    "cold": 0.0061,
+    "rain": -0.0581
+  },
+  "backtest": {
+    "games_tested": 11,
+    "seasons": [
+      2024,
+      2025
+    ],
+    "attendance_mae_model": 3581,
+    "attendance_mae_baseline": 7365,
+    "fans_mae_model": 3509,
+    "fans_mae_baseline": 6982,
+    "fans_rmse_model": 3790,
+    "model_beats_baseline": true
+  },
+  "backtest_games": [
+    {
+      "game_date": "2024-08-31",
+      "opponent": "Houston Christian",
+      "actual_attendance": 27080,
+      "model_attendance": 22303,
+      "baseline_attendance": 22990,
+      "actual_fans": 19435,
+      "model_fans": 16460,
+      "baseline_fans": 17948
+    },
+    {
+      "game_date": "2024-09-06",
+      "opponent": "BYU",
+      "actual_attendance": 31172,
+      "model_attendance": 26751,
+      "baseline_attendance": 22990,
+      "actual_fans": 25344,
+      "model_fans": 20603,
+      "baseline_fans": 17920
+    },
+    {
+      "game_date": "2024-09-21",
+      "opponent": "TCU",
+      "actual_attendance": 33168,
+      "model_attendance": 32444,
+      "baseline_attendance": 22990,
+      "actual_fans": 28478,
+      "model_fans": 26095,
+      "baseline_fans": 17934
+    },
+    {
+      "game_date": "2024-09-28",
+      "opponent": "Florida State",
+      "actual_attendance": 34879,
+      "model_attendance": 30184,
+      "baseline_attendance": 22430,
+      "actual_fans": 29170,
+      "model_fans": 24619,
+      "baseline_fans": 17531
+    },
+    {
+      "game_date": "2024-11-02",
+      "opponent": "Pittsburgh",
+      "actual_attendance": 34648,
+      "model_attendance": 31777,
+      "baseline_attendance": 22430,
+      "actual_fans": 29163,
+      "model_fans": 26143,
+      "baseline_fans": 17553
+    },
+    {
+      "game_date": "2024-11-16",
+      "opponent": "Boston College",
+      "actual_attendance": 34438,
+      "model_attendance": 29368,
+      "baseline_attendance": 22430,
+      "actual_fans": 28786,
+      "model_fans": 24204,
+      "baseline_fans": 17578
+    },
+    {
+      "game_date": "2024-11-30",
+      "opponent": "California",
+      "actual_attendance": 33178,
+      "model_attendance": 27310,
+      "baseline_attendance": 22430,
+      "actual_fans": 28565,
+      "model_fans": 22653,
+      "baseline_fans": 17598
+    },
+    {
+      "game_date": "2025-08-30",
+      "opponent": "East Texas A&M",
+      "actual_attendance": 33044,
+      "model_attendance": 31789,
+      "baseline_attendance": 30473,
+      "actual_fans": 26005,
+      "model_fans": 24484,
+      "baseline_fans": 23951
+    },
+    {
+      "game_date": "2025-09-06",
+      "opponent": "Baylor",
+      "actual_attendance": 34852,
+      "model_attendance": 31869,
+      "baseline_attendance": 30473,
+      "actual_fans": 29131,
+      "model_fans": 25394,
+      "baseline_fans": 23951
+    },
+    {
+      "game_date": "2025-10-04",
+      "opponent": "Syracuse",
+      "actual_attendance": 34845,
+      "model_attendance": 34062,
+      "baseline_attendance": 34286,
+      "actual_fans": 28844,
+      "model_fans": 27915,
+      "baseline_fans": 26977
+    },
+    {
+      "game_date": "2025-10-11",
+      "opponent": "Stanford",
+      "actual_attendance": 30654,
+      "model_attendance": 36603,
+      "baseline_attendance": 34286,
+      "actual_fans": 24178,
+      "model_fans": 28431,
+      "baseline_fans": 27000
+    }
+  ],
+  "similar_past_games": [
+    {
+      "game_date": "2024-11-16",
+      "opponent": "Boston College",
+      "kickoff_local": "2024-11-16 14:30",
+      "feels_like_f_max": 71.9,
+      "reported_attendance": 34438,
+      "scanned_fans": 28786
+    },
+    {
+      "game_date": "2025-10-11",
+      "opponent": "Stanford",
+      "kickoff_local": "2025-10-11 11:00",
+      "feels_like_f_max": 91.2,
+      "reported_attendance": 30654,
+      "scanned_fans": 24178
+    },
+    {
+      "game_date": "2025-10-04",
+      "opponent": "Syracuse",
+      "kickoff_local": "2025-10-04 14:30",
+      "feels_like_f_max": 87.0,
+      "reported_attendance": 34845,
+      "scanned_fans": 28844
+    },
+    {
+      "game_date": "2024-11-30",
+      "opponent": "California",
+      "kickoff_local": "2024-11-30 14:30",
+      "feels_like_f_max": 52.5,
+      "reported_attendance": 33178,
+      "scanned_fans": 28565
+    },
+    {
+      "game_date": "2024-09-28",
+      "opponent": "Florida State",
+      "kickoff_local": "2024-09-28 19:00",
+      "feels_like_f_max": 76.1,
+      "reported_attendance": 34879,
+      "scanned_fans": 29170
+    }
+  ],
+  "adjustments": {},
+  "not_in_model": [
+    "special_event = Homecoming: no past game in our data is marked with events, so the model cannot measure its effect. Any change for it must be an explicit, logged adjustment."
+  ]
+}

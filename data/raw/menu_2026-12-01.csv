@@ -1,0 +1,14 @@
+item_id,item_name,category,regular_price,value_price,basis,source_url
+HOTDOG,Hot dog,hot_food,7,5,value $5 source SMU 2023; regular estimate,https://smumustangs.com/news/2023/8/24/football-game-ready
+NACHOS,Nachos,hot_food,8,5,value estimate (matched hot dog in 2019-2022); regular estimate,https://smumustangs.com/news/2022/8/31/general-keys-to-gameday-at-ford-stadium
+PRETZEL,Soft pretzel,hot_food,7,5,value estimate (matched hot dog in 2019-2022); regular estimate,https://smumustangs.com/news/2022/8/31/general-keys-to-gameday-at-ford-stadium
+POPCORN,Popcorn,snack,6,,estimate,
+CANDY,Candy,snack,5,,estimate,
+BBQSAND,BBQ sandwich,specialty,12,,estimate,
+TACOS,Street tacos (3),specialty,11,,estimate,
+ICEPOP,Frozen fruit pop,frozen,6,,estimate price; SMU 2024 names a gourmet ice pop vendor,https://smumustangs.com/news/2024/8/2/football-new-league-new-gameday
+SODA,Fountain soda,drink,6,4,value $4 source SMU 2023; regular estimate,https://smumustangs.com/news/2023/8/24/football-game-ready
+WATER,Bottled water,drink,4,4,regular $4 fan review (TripAdvisor); value estimate (matched soda 2019-2022),https://www.tripadvisor.com/Attraction_Review-g55711-d1145220-Reviews-Gerald_J_Ford_Stadium-Dallas_Texas.html
+SPORTS,Sports drink,drink,6,,estimate,
+BEER,Domestic beer 16 oz,alcohol,10,7,"value estimate ($5 in 2021, $6 in 2022 at Sec 127, SMU); regular estimate",https://smumustangs.com/news/2022/8/31/general-keys-to-gameday-at-ford-stadium
+PREMBEER,Craft/premium beer,alcohol,12,,estimate,

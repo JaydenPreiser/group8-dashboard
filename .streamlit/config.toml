@@ -1,0 +1,6 @@
+# Streamlit settings for the Game-Day Planner dashboard. No secrets here (those go in secrets.toml, which is gitignored).
+
+[browser]
+# Do not send anonymous usage statistics from the browser to Streamlit (found by the Chrome DevTools MCP test,
+# work/tests/dashboard_test_2026-12-01.md).
+gatherUsageStats = false

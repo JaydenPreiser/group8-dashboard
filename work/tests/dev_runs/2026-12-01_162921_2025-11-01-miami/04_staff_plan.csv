@@ -1,0 +1,9 @@
+stand_id,expected_transactions,workers,transactions_per_worker,max_tx_per_worker_for_target,expected_peak_wait_min,expected_avg_wait_min,shift_hours,hourly_wage,labor_cost,basis,adjustment
+BBQ,2166,21,103.2,103.7,8.5,3.8,6.5,16.0,2184.0,16 past games at this stand with peak wait <= 10 min,
+BEER,2706,27,100.2,104.0,7.6,3.4,6.5,16.0,2808.0,31 past games at this stand with peak wait <= 10 min,
+EAST,6164,61,101.1,101.2,7.2,3.3,6.5,16.0,6344.0,20 past games at this stand with peak wait <= 10 min,
+TACO,2085,21,99.3,103.6,6.8,3.1,6.5,16.0,2184.0,20 past games at this stand with peak wait <= 10 min,
+V101,3683,35,105.2,106.5,9.8,4.4,6.5,16.0,3640.0,15 past games at this stand with peak wait <= 10 min,
+V127,3593,35,102.6,103.8,8.5,3.8,6.5,16.0,3640.0,17 past games at this stand with peak wait <= 10 min,
+V207,1426,14,101.9,103.2,8.4,3.8,6.5,16.0,1456.0,33 past games at this stand with peak wait <= 10 min,
+WEST,6266,61,102.7,102.8,8.1,3.6,6.5,16.0,6344.0,28 past games at this stand with peak wait <= 10 min,

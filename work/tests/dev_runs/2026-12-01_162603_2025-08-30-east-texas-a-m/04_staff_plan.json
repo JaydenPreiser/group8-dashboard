@@ -1,0 +1,12 @@
+{
+  "totals": {
+    "workers": 309,
+    "labor_cost": 32136.0,
+    "labor_cost_per_fan": 1.32,
+    "worst_expected_peak_wait_min": 9.8,
+    "stands_over_target": 0,
+    "peak_wait_target_min": 10,
+    "items_per_transaction": 1.6
+  },
+  "adjustments": {}
+}

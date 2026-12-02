@@ -1,0 +1,1181 @@
+{
+  "run_id": "2026-12-01_170038_2025-11-01-miami",
+  "game_date": "2025-11-01",
+  "opponent": "Miami",
+  "scored_at": "2026-12-01T17:09:17",
+  "decision": "approved",
+  "forecast": {
+    "fans_forecast": 27329,
+    "fans_actual": 28827,
+    "fans_scanned": 29498,
+    "fans_error": -1498,
+    "fans_in_80pct_range": true,
+    "reported_forecast": 33948,
+    "reported_actual": 35074,
+    "reported_error": -1126,
+    "baseline_reported": 34286,
+    "baseline_error": -788
+  },
+  "comparison": [
+    {
+      "measure": "waste_units",
+      "our_plan": 2214,
+      "old_manager": 2075,
+      "difference": 139,
+      "ours_better": false
+    },
+    {
+      "measure": "waste_cost",
+      "our_plan": 5677.95,
+      "old_manager": 6372.65,
+      "difference": -694.7,
+      "ours_better": true
+    },
+    {
+      "measure": "sellouts",
+      "our_plan": 2,
+      "old_manager": 16,
+      "difference": -14,
+      "ours_better": true
+    },
+    {
+      "measure": "lost_sales_revenue",
+      "our_plan": 115.0,
+      "old_manager": 11541.0,
+      "difference": -11426.0,
+      "ours_better": true
+    },
+    {
+      "measure": "revenue",
+      "our_plan": 290246.0,
+      "old_manager": 278820.0,
+      "difference": 11426.0,
+      "ours_better": true
+    },
+    {
+      "measure": "workers",
+      "our_plan": 305,
+      "old_manager": 164,
+      "difference": 141,
+      "ours_better": false
+    },
+    {
+      "measure": "labor_cost",
+      "our_plan": 31720.0,
+      "old_manager": 17056.0,
+      "difference": 14664.0,
+      "ours_better": false
+    },
+    {
+      "measure": "labor_cost_per_fan",
+      "our_plan": 1.1,
+      "old_manager": 0.59,
+      "difference": 0.51,
+      "ours_better": false
+    },
+    {
+      "measure": "avg_wait_min",
+      "our_plan": 2.5,
+      "old_manager": 15.7,
+      "difference": -13.2,
+      "ours_better": true
+    },
+    {
+      "measure": "worst_peak_wait_min",
+      "our_plan": 7.5,
+      "old_manager": 45.0,
+      "difference": -37.5,
+      "ours_better": true
+    },
+    {
+      "measure": "stands_over_wait_target",
+      "our_plan": 0,
+      "old_manager": 8,
+      "difference": -8,
+      "ours_better": true
+    },
+    {
+      "measure": "net_after_food_waste_labor",
+      "our_plan": 174735.65,
+      "old_manager": 180112.0,
+      "difference": -5376.35,
+      "ours_better": false
+    }
+  ],
+  "our_plan": {
+    "units_ordered": 60510,
+    "waste_units": 2214,
+    "waste_cost": 5677.95,
+    "sellouts": 2,
+    "stand_items": 53,
+    "lost_sales_units": 23,
+    "lost_sales_revenue": 115.0,
+    "revenue": 290246.0,
+    "workers": 305,
+    "labor_cost": 31720.0,
+    "labor_cost_per_fan": 1.1,
+    "avg_wait_min": 2.5,
+    "worst_peak_wait_min": 7.5,
+    "stands_over_wait_target": 0,
+    "net_after_food_waste_labor": 174735.65,
+    "per_stand_item": [
+      {
+        "stand_id": "BBQ",
+        "item_id": "BBQSAND",
+        "units": 1590,
+        "true_demand": 1251,
+        "sold": 1251,
+        "waste": 339,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "BEER",
+        "units": 910,
+        "true_demand": 554,
+        "sold": 554,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "SODA",
+        "units": 1060,
+        "true_demand": 865,
+        "sold": 865,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "WATER",
+        "units": 1040,
+        "true_demand": 626,
+        "sold": 626,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "BEER",
+        "units": 1270,
+        "true_demand": 988,
+        "sold": 988,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "PREMBEER",
+        "units": 720,
+        "true_demand": 547,
+        "sold": 547,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "SODA",
+        "units": 1590,
+        "true_demand": 1001,
+        "sold": 1001,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "SPORTS",
+        "units": 760,
+        "true_demand": 391,
+        "sold": 391,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "WATER",
+        "units": 1660,
+        "true_demand": 1174,
+        "sold": 1174,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "BEER",
+        "units": 1830,
+        "true_demand": 1164,
+        "sold": 1164,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "CANDY",
+        "units": 830,
+        "true_demand": 792,
+        "sold": 792,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "HOTDOG",
+        "units": 1270,
+        "true_demand": 1069,
+        "sold": 1069,
+        "waste": 201,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "ICEPOP",
+        "units": 600,
+        "true_demand": 427,
+        "sold": 427,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "NACHOS",
+        "units": 760,
+        "true_demand": 544,
+        "sold": 544,
+        "waste": 216,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "POPCORN",
+        "units": 1360,
+        "true_demand": 911,
+        "sold": 911,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "PREMBEER",
+        "units": 980,
+        "true_demand": 688,
+        "sold": 688,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "PRETZEL",
+        "units": 600,
+        "true_demand": 522,
+        "sold": 522,
+        "waste": 78,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "SODA",
+        "units": 2250,
+        "true_demand": 1339,
+        "sold": 1339,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "SPORTS",
+        "units": 920,
+        "true_demand": 706,
+        "sold": 706,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "WATER",
+        "units": 1960,
+        "true_demand": 1625,
+        "sold": 1625,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "BEER",
+        "units": 880,
+        "true_demand": 653,
+        "sold": 653,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "SODA",
+        "units": 1100,
+        "true_demand": 834,
+        "sold": 834,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "TACOS",
+        "units": 1330,
+        "true_demand": 955,
+        "sold": 955,
+        "waste": 375,
+        "sold_out": false
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "WATER",
+        "units": 1130,
+        "true_demand": 751,
+        "sold": 751,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "BEER",
+        "units": 1640,
+        "true_demand": 1182,
+        "sold": 1182,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "HOTDOG",
+        "units": 1170,
+        "true_demand": 1103,
+        "sold": 1103,
+        "waste": 67,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "NACHOS",
+        "units": 680,
+        "true_demand": 554,
+        "sold": 554,
+        "waste": 126,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "PRETZEL",
+        "units": 570,
+        "true_demand": 429,
+        "sold": 429,
+        "waste": 141,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "SODA",
+        "units": 1760,
+        "true_demand": 1450,
+        "sold": 1450,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "WATER",
+        "units": 2010,
+        "true_demand": 1292,
+        "sold": 1292,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "BEER",
+        "units": 1530,
+        "true_demand": 1154,
+        "sold": 1154,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "HOTDOG",
+        "units": 1190,
+        "true_demand": 996,
+        "sold": 996,
+        "waste": 194,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "NACHOS",
+        "units": 670,
+        "true_demand": 614,
+        "sold": 614,
+        "waste": 56,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "PRETZEL",
+        "units": 530,
+        "true_demand": 449,
+        "sold": 449,
+        "waste": 81,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "SODA",
+        "units": 1850,
+        "true_demand": 1402,
+        "sold": 1402,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "WATER",
+        "units": 1860,
+        "true_demand": 1342,
+        "sold": 1342,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "BEER",
+        "units": 570,
+        "true_demand": 456,
+        "sold": 456,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "HOTDOG",
+        "units": 460,
+        "true_demand": 473,
+        "sold": 460,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "NACHOS",
+        "units": 270,
+        "true_demand": 235,
+        "sold": 235,
+        "waste": 35,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "PRETZEL",
+        "units": 210,
+        "true_demand": 220,
+        "sold": 210,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "SODA",
+        "units": 740,
+        "true_demand": 631,
+        "sold": 631,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "WATER",
+        "units": 830,
+        "true_demand": 575,
+        "sold": 575,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "BEER",
+        "units": 1820,
+        "true_demand": 1374,
+        "sold": 1374,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "CANDY",
+        "units": 900,
+        "true_demand": 587,
+        "sold": 587,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "HOTDOG",
+        "units": 1330,
+        "true_demand": 1152,
+        "sold": 1152,
+        "waste": 178,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "ICEPOP",
+        "units": 540,
+        "true_demand": 377,
+        "sold": 377,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "NACHOS",
+        "units": 750,
+        "true_demand": 698,
+        "sold": 698,
+        "waste": 52,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "POPCORN",
+        "units": 1320,
+        "true_demand": 1014,
+        "sold": 1014,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "PREMBEER",
+        "units": 1000,
+        "true_demand": 707,
+        "sold": 707,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "PRETZEL",
+        "units": 610,
+        "true_demand": 535,
+        "sold": 535,
+        "waste": 75,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "SODA",
+        "units": 2100,
+        "true_demand": 1464,
+        "sold": 1464,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "SPORTS",
+        "units": 930,
+        "true_demand": 745,
+        "sold": 745,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "WATER",
+        "units": 2270,
+        "true_demand": 1402,
+        "sold": 1402,
+        "waste": 0,
+        "sold_out": false
+      }
+    ],
+    "per_stand_wait": {
+      "BBQ": {
+        "workers": 23,
+        "avg_wait": 2.2,
+        "peak_wait": 4.8
+      },
+      "BEER": {
+        "workers": 29,
+        "avg_wait": 2.1,
+        "peak_wait": 4.6
+      },
+      "EAST": {
+        "workers": 68,
+        "avg_wait": 2.2,
+        "peak_wait": 4.9
+      },
+      "TACO": {
+        "workers": 23,
+        "avg_wait": 1.9,
+        "peak_wait": 4.3
+      },
+      "V101": {
+        "workers": 39,
+        "avg_wait": 2.9,
+        "peak_wait": 6.4
+      },
+      "V127": {
+        "workers": 39,
+        "avg_wait": 2.8,
+        "peak_wait": 6.1
+      },
+      "V207": {
+        "workers": 16,
+        "avg_wait": 3.4,
+        "peak_wait": 7.5
+      },
+      "WEST": {
+        "workers": 68,
+        "avg_wait": 2.4,
+        "peak_wait": 5.4
+      }
+    }
+  },
+  "old_manager": {
+    "units_ordered": 50230,
+    "waste_units": 2075,
+    "waste_cost": 6372.65,
+    "sellouts": 16,
+    "stand_items": 53,
+    "lost_sales_units": 2230,
+    "lost_sales_revenue": 11541.0,
+    "revenue": 278820.0,
+    "workers": 164,
+    "labor_cost": 17056.0,
+    "labor_cost_per_fan": 0.59,
+    "avg_wait_min": 15.7,
+    "worst_peak_wait_min": 45.0,
+    "stands_over_wait_target": 8,
+    "net_after_food_waste_labor": 180112.0,
+    "per_stand_item": [
+      {
+        "stand_id": "V101",
+        "item_id": "HOTDOG",
+        "units": 1080,
+        "true_demand": 1103,
+        "sold": 1080,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "NACHOS",
+        "units": 680,
+        "true_demand": 554,
+        "sold": 554,
+        "waste": 126,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "PRETZEL",
+        "units": 470,
+        "true_demand": 429,
+        "sold": 429,
+        "waste": 41,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "SODA",
+        "units": 1570,
+        "true_demand": 1450,
+        "sold": 1450,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "WATER",
+        "units": 1630,
+        "true_demand": 1292,
+        "sold": 1292,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V101",
+        "item_id": "BEER",
+        "units": 1360,
+        "true_demand": 1182,
+        "sold": 1182,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "HOTDOG",
+        "units": 1030,
+        "true_demand": 996,
+        "sold": 996,
+        "waste": 34,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "NACHOS",
+        "units": 620,
+        "true_demand": 614,
+        "sold": 614,
+        "waste": 6,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "PRETZEL",
+        "units": 550,
+        "true_demand": 449,
+        "sold": 449,
+        "waste": 101,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "SODA",
+        "units": 1650,
+        "true_demand": 1402,
+        "sold": 1402,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "WATER",
+        "units": 1290,
+        "true_demand": 1342,
+        "sold": 1290,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V127",
+        "item_id": "BEER",
+        "units": 1430,
+        "true_demand": 1154,
+        "sold": 1154,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "HOTDOG",
+        "units": 180,
+        "true_demand": 473,
+        "sold": 180,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "NACHOS",
+        "units": 140,
+        "true_demand": 235,
+        "sold": 140,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "PRETZEL",
+        "units": 100,
+        "true_demand": 220,
+        "sold": 100,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "SODA",
+        "units": 220,
+        "true_demand": 631,
+        "sold": 220,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "WATER",
+        "units": 300,
+        "true_demand": 575,
+        "sold": 300,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "V207",
+        "item_id": "BEER",
+        "units": 280,
+        "true_demand": 456,
+        "sold": 280,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "TACOS",
+        "units": 1230,
+        "true_demand": 955,
+        "sold": 955,
+        "waste": 275,
+        "sold_out": false
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "SODA",
+        "units": 700,
+        "true_demand": 834,
+        "sold": 700,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "WATER",
+        "units": 790,
+        "true_demand": 751,
+        "sold": 751,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "TACO",
+        "item_id": "BEER",
+        "units": 840,
+        "true_demand": 653,
+        "sold": 653,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "BBQSAND",
+        "units": 2060,
+        "true_demand": 1251,
+        "sold": 1251,
+        "waste": 809,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "SODA",
+        "units": 890,
+        "true_demand": 865,
+        "sold": 865,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "WATER",
+        "units": 1210,
+        "true_demand": 626,
+        "sold": 626,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BBQ",
+        "item_id": "BEER",
+        "units": 880,
+        "true_demand": 554,
+        "sold": 554,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "HOTDOG",
+        "units": 1210,
+        "true_demand": 1069,
+        "sold": 1069,
+        "waste": 141,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "NACHOS",
+        "units": 610,
+        "true_demand": 544,
+        "sold": 544,
+        "waste": 66,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "PRETZEL",
+        "units": 650,
+        "true_demand": 522,
+        "sold": 522,
+        "waste": 128,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "POPCORN",
+        "units": 820,
+        "true_demand": 911,
+        "sold": 820,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "CANDY",
+        "units": 660,
+        "true_demand": 792,
+        "sold": 660,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "ICEPOP",
+        "units": 500,
+        "true_demand": 427,
+        "sold": 427,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "SODA",
+        "units": 1670,
+        "true_demand": 1339,
+        "sold": 1339,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "WATER",
+        "units": 1930,
+        "true_demand": 1625,
+        "sold": 1625,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "SPORTS",
+        "units": 980,
+        "true_demand": 706,
+        "sold": 706,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "BEER",
+        "units": 1190,
+        "true_demand": 1164,
+        "sold": 1164,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "EAST",
+        "item_id": "PREMBEER",
+        "units": 790,
+        "true_demand": 688,
+        "sold": 688,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "HOTDOG",
+        "units": 1500,
+        "true_demand": 1152,
+        "sold": 1152,
+        "waste": 348,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "NACHOS",
+        "units": 620,
+        "true_demand": 698,
+        "sold": 620,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "PRETZEL",
+        "units": 510,
+        "true_demand": 535,
+        "sold": 510,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "POPCORN",
+        "units": 960,
+        "true_demand": 1014,
+        "sold": 960,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "CANDY",
+        "units": 530,
+        "true_demand": 587,
+        "sold": 530,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "ICEPOP",
+        "units": 650,
+        "true_demand": 377,
+        "sold": 377,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "SODA",
+        "units": 1250,
+        "true_demand": 1464,
+        "sold": 1250,
+        "waste": 0,
+        "sold_out": true
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "WATER",
+        "units": 1560,
+        "true_demand": 1402,
+        "sold": 1402,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "SPORTS",
+        "units": 970,
+        "true_demand": 745,
+        "sold": 745,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "BEER",
+        "units": 1590,
+        "true_demand": 1374,
+        "sold": 1374,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "WEST",
+        "item_id": "PREMBEER",
+        "units": 800,
+        "true_demand": 707,
+        "sold": 707,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "SODA",
+        "units": 1130,
+        "true_demand": 1001,
+        "sold": 1001,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "WATER",
+        "units": 1250,
+        "true_demand": 1174,
+        "sold": 1174,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "SPORTS",
+        "units": 530,
+        "true_demand": 391,
+        "sold": 391,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "BEER",
+        "units": 1530,
+        "true_demand": 988,
+        "sold": 988,
+        "waste": 0,
+        "sold_out": false
+      },
+      {
+        "stand_id": "BEER",
+        "item_id": "PREMBEER",
+        "units": 660,
+        "true_demand": 547,
+        "sold": 547,
+        "waste": 0,
+        "sold_out": false
+      }
+    ],
+    "per_stand_wait": {
+      "BBQ": {
+        "workers": 13,
+        "avg_wait": 14.5,
+        "peak_wait": 32.3
+      },
+      "BEER": {
+        "workers": 19,
+        "avg_wait": 20.2,
+        "peak_wait": 45.0
+      },
+      "EAST": {
+        "workers": 33,
+        "avg_wait": 15.9,
+        "peak_wait": 35.4
+      },
+      "TACO": {
+        "workers": 11,
+        "avg_wait": 15.5,
+        "peak_wait": 34.4
+      },
+      "V101": {
+        "workers": 24,
+        "avg_wait": 14.4,
+        "peak_wait": 31.9
+      },
+      "V127": {
+        "workers": 20,
+        "avg_wait": 16.2,
+        "peak_wait": 35.9
+      },
+      "V207": {
+        "workers": 5,
+        "avg_wait": 14.2,
+        "peak_wait": 31.5
+      },
+      "WEST": {
+        "workers": 39,
+        "avg_wait": 14.3,
+        "peak_wait": 31.7
+      }
+    }
+  }
+}

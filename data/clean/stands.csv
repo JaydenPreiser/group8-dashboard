@@ -1,0 +1,9 @@
+stand_id,stand_name,location,level,stand_type,basis,source_url
+V101,Value Stand 101,Section 101,lower,value,source: SMU 2023 (value pricing at Sections 101 & 127),https://smumustangs.com/news/2023/8/24/football-game-ready
+V127,Value Stand 127,Section 127,lower,value,"source: SMU 2019, 2022, 2023",https://smumustangs.com/news/2023/8/24/football-game-ready
+V207,Value Stand 207,Section 207,upper,value,source: SMU 2019 (Stands 127 & 207); not confirmed after 2019,https://smumustangs.com/news/2019/9/4/football-keys-to-gameday-at-ford-stadium
+TACO,Taco Stand,Near Section 107,lower,taco,"source: SMU 2016-2021 (taco stand near 107); generic name, not the vendor's",https://smumustangs.com/news/2021/8/23/football-keys-to-gameday-at-ford-stadium
+BBQ,BBQ Stand,Near Section 116,lower,bbq,source: SMU 2016-2024 (BBQ vendor near 116; 2024 names BBQ vendors); generic name,https://smumustangs.com/news/2024/8/2/football-new-league-new-gameday
+EAST,East Main Concessions,East concourse,lower,main,estimate: stands for many full-menu stands (SMU 2024: 130 locations),https://smumustangs.com/news/2024/8/2/football-new-league-new-gameday
+WEST,West Main Concessions,West concourse,lower,main,estimate: stands for many full-menu stands (SMU 2024: 130 locations),https://smumustangs.com/news/2024/8/2/football-new-league-new-gameday
+BEER,Beer & Drinks Stand,East plaza,plaza,drinks,estimate location; SMU 2024 mentions beer happy hour in the east plaza,https://smumustangs.com/news/2024/8/2/football-new-league-new-gameday

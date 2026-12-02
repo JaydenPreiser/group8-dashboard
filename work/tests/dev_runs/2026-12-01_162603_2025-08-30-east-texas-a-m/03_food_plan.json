@@ -1,0 +1,203 @@
+{
+  "totals": {
+    "fans_in_seats": 24435,
+    "order_units": 62340,
+    "order_cost": 115610.0,
+    "expected_revenue": 342988.9,
+    "expected_waste_units": 1675,
+    "expected_waste_cost": 3833.12,
+    "items_over_10pct_sellout_risk": 17,
+    "expected_spend_per_fan": 14.04
+  },
+  "per_fan_rate": {
+    "BBQSAND": 0.0695,
+    "BEER": 0.4392,
+    "CANDY": 0.0461,
+    "HOTDOG": 0.2256,
+    "ICEPOP": 0.0388,
+    "NACHOS": 0.1229,
+    "POPCORN": 0.0699,
+    "PREMBEER": 0.1121,
+    "PRETZEL": 0.1018,
+    "SODA": 0.3608,
+    "SPORTS": 0.0795,
+    "TACOS": 0.0549,
+    "WATER": 0.3697
+  },
+  "item_effects_per_unit": {
+    "BBQSAND": {
+      "heat": -0.0035,
+      "cold": 0.0091,
+      "early": -0.0089,
+      "night": 0.0067,
+      "rain": 0.0015,
+      "acc": 0.012,
+      "rival": -0.0008
+    },
+    "BEER": {
+      "heat": 0.0399,
+      "cold": -0.0504,
+      "early": -0.0893,
+      "night": 0.0609,
+      "rain": -0.0374,
+      "acc": 0.0306,
+      "rival": 0.0325
+    },
+    "CANDY": {
+      "heat": 0.0003,
+      "cold": -0.0014,
+      "early": -0.0007,
+      "night": 0.0004,
+      "rain": -0.0035,
+      "acc": 0.005,
+      "rival": 0.0024
+    },
+    "HOTDOG": {
+      "heat": -0.0211,
+      "cold": 0.0288,
+      "early": -0.0277,
+      "night": 0.0355,
+      "rain": 0.0024,
+      "acc": 0.0131,
+      "rival": 0.0048
+    },
+    "ICEPOP": {
+      "heat": 0.0261,
+      "cold": -0.0056,
+      "early": -0.0025,
+      "night": -0.0001,
+      "rain": -0.0052,
+      "acc": -0.0015,
+      "rival": 0.0
+    },
+    "NACHOS": {
+      "heat": -0.008,
+      "cold": 0.0189,
+      "early": -0.0147,
+      "night": 0.0161,
+      "rain": -0.0052,
+      "acc": 0.0078,
+      "rival": 0.0023
+    },
+    "POPCORN": {
+      "heat": -0.0008,
+      "cold": -0.002,
+      "early": 0.0005,
+      "night": 0.0016,
+      "rain": -0.0046,
+      "acc": 0.0071,
+      "rival": -0.0011
+    },
+    "PREMBEER": {
+      "heat": 0.0081,
+      "cold": -0.0142,
+      "early": -0.0214,
+      "night": 0.0155,
+      "rain": -0.0117,
+      "acc": 0.0113,
+      "rival": 0.013
+    },
+    "PRETZEL": {
+      "heat": -0.0071,
+      "cold": 0.0145,
+      "early": -0.0127,
+      "night": 0.0139,
+      "rain": -0.0002,
+      "acc": 0.0095,
+      "rival": -0.0009
+    },
+    "SODA": {
+      "heat": 0.057,
+      "cold": -0.0034,
+      "early": 0.0026,
+      "night": 0.003,
+      "rain": -0.0383,
+      "acc": 0.0349,
+      "rival": 0.0028
+    },
+    "SPORTS": {
+      "heat": 0.0266,
+      "cold": -0.0011,
+      "early": -0.0015,
+      "night": -0.0006,
+      "rain": -0.0097,
+      "acc": 0.0096,
+      "rival": 0.001
+    },
+    "TACOS": {
+      "heat": -0.0032,
+      "cold": 0.0082,
+      "early": -0.0066,
+      "night": 0.0061,
+      "rain": -0.0001,
+      "acc": 0.0094,
+      "rival": 0.0001
+    },
+    "WATER": {
+      "heat": 0.1148,
+      "cold": -0.0019,
+      "early": 0.0109,
+      "night": 0.0061,
+      "rain": -0.0421,
+      "acc": 0.027,
+      "rival": 0.0107
+    }
+  },
+  "adjustments": {},
+  "by_item": {
+    "BBQSAND": {
+      "expected_demand": 1698,
+      "order_units": 1820
+    },
+    "BEER": {
+      "expected_demand": 10732,
+      "order_units": 13600
+    },
+    "CANDY": {
+      "expected_demand": 1127,
+      "order_units": 1460
+    },
+    "HOTDOG": {
+      "expected_demand": 5514,
+      "order_units": 6000
+    },
+    "ICEPOP": {
+      "expected_demand": 949,
+      "order_units": 1240
+    },
+    "NACHOS": {
+      "expected_demand": 3002,
+      "order_units": 3280
+    },
+    "POPCORN": {
+      "expected_demand": 1707,
+      "order_units": 2210
+    },
+    "PREMBEER": {
+      "expected_demand": 2739,
+      "order_units": 3510
+    },
+    "PRETZEL": {
+      "expected_demand": 2488,
+      "order_units": 2720
+    },
+    "SODA": {
+      "expected_demand": 8815,
+      "order_units": 11120
+    },
+    "SPORTS": {
+      "expected_demand": 1942,
+      "order_units": 2490
+    },
+    "TACOS": {
+      "expected_demand": 1342,
+      "order_units": 1440
+    },
+    "WATER": {
+      "expected_demand": 9032,
+      "order_units": 11450
+    }
+  },
+  "history_games": 57,
+  "stand_share_games": 8
+}

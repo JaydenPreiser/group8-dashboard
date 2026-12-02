@@ -1,0 +1,25 @@
+{
+  "totals": {
+    "workers": 305,
+    "labor_cost": 31720.0,
+    "labor_cost_per_fan": 1.16,
+    "worst_expected_peak_wait_min": 9.8,
+    "stands_over_target": 0,
+    "peak_wait_target_min": 10,
+    "items_per_transaction": 1.6
+  },
+  "adjustments": {
+    "EAST": {
+      "workers": 67,
+      "reason": "Manager (Jayden) asked for a buffer for a crowd ~10% above forecast (Homecoming not in model; checker W2)"
+    },
+    "WEST": {
+      "workers": 68,
+      "reason": "Manager (Jayden) asked for a buffer for a crowd ~10% above forecast (Homecoming not in model; checker W2)"
+    },
+    "V101": {
+      "workers": 39,
+      "reason": "Manager (Jayden) asked for a buffer for a crowd ~10% above forecast (Homecoming not in model; checker W2)"
+    }
+  }
+}

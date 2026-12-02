@@ -1,0 +1,23 @@
+# secrets
+.env
+.streamlit/secrets.toml
+
+# databases
+*.db
+*.sqlite
+*.sqlite3
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local Claude settings
+.claude/settings.local.json
+
+# not ours to publish / personal (D22)
+Docs/
+docs/
+.vscode/
+*Proposal*.pdf

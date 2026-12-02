@@ -1,0 +1,27 @@
+{
+  "run_id": "2026-12-01_170038_2025-11-01-miami",
+  "input_file": "data\\raw\\game_week_2025-11-01_miami.csv",
+  "started": "2026-12-01T17:00:38",
+  "status": "approved",
+  "game": {
+    "game_date": "2025-11-01",
+    "day_of_week": "Saturday",
+    "kickoff_local": "11:00",
+    "opponent": "Miami",
+    "opponent_conference": "ACC",
+    "opponent_division": "FBS",
+    "conference_game": true,
+    "acc_season": true,
+    "special_event": "Homecoming",
+    "forecast_made_on": "2025-10-25",
+    "forecast_temp_kickoff_f": "62",
+    "forecast_feels_like_max_f": "70",
+    "forecast_rain_chance_pct": "16",
+    "forecast_wind_mph_max": "0"
+  },
+  "cutoff_date": "2025-11-01",
+  "checker_round": 3,
+  "decided_by": "Jayden",
+  "decided_at": "2026-12-01T17:09:15",
+  "note": "Approved after 3 checker rounds (FLAGGED_FOR_MANAGER). Manager asked for a +10% Homecoming buffer on food (x1.10 all items) and staff. Open conflict R2 is a notes miscount only (16 vs 15 items over 25% sellout); the CSV is correct."
+}

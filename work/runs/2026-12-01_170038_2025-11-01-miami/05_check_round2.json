@@ -1,0 +1,15 @@
+{
+  "round": 2,
+  "max_rounds": 3,
+  "verdict": "PASS",
+  "conflicts": [],
+  "warnings": [
+    {
+      "id": "F4",
+      "level": "warning",
+      "owner": "manager",
+      "what": "special_event = Homecoming: no past game in our data is marked with events, so the model cannot measure its effect. Any change for it must be an explicit, logged adjustment.",
+      "fix": "manager decides whether to adjust"
+    }
+  ]
+}

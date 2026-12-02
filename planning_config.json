@@ -1,0 +1,17 @@
+{
+  "_about": "Settings the /plan-game scripts use. Each one is a business choice; see decisions.md D15. Agents may read this file but never change it; a person changes it and logs why.",
+  "stadium_capacity": 33200,
+  "rivals": ["TCU", "North Texas"],
+  "stands_open_minutes": 300,
+  "food_cost_share": {"hot_food": 0.30, "snack": 0.25, "specialty": 0.35, "frozen": 0.30, "drink": 0.20, "alcohol": 0.30},
+  "perishable_categories": ["hot_food", "specialty"],
+  "nonperishable_service_level": 0.95,
+  "order_round_to": 10,
+  "peak_wait_target_min": 10,
+  "min_workers_per_stand": 2,
+  "ridge_lambda": 1.0,
+  "recent_games_for_stand_share": 8,
+  "checker_max_rounds": 3,
+  "max_adjust_factor": 1.5,
+  "min_adjust_factor": 0.67
+}
