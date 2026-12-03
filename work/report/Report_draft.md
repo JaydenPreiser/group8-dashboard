@@ -161,7 +161,8 @@ scans.
 - Scripts stop on blank required fields, negative prices or quantities, attendance below 0 or above 40,000, and
   dates that do not parse, and name the file, row and field (rule 2).
 - **Flagged, not stopped** (13 flags in `data_flags`):
-    - 7 games reported above 33,200 seats (up to 35,569). Real, because tickets can exceed seats (D8).
+    - 7 games reported above 33,200 seats (up to 35,569). Real, because tickets can exceed seats (D8). One is our
+    Miami test game (35,074), which Claude first wanted to remove as bad data (D26, section 6).
     - 2 games in 2023 with the same 21,490. Checked against box scores; both real (D9).
     - The 4 games of 2020 (capped at 7,898 by COVID limits) are left out of training but kept in the database (D9).
 - The load is all-or-nothing: one bad row and nothing is loaded.
@@ -220,6 +221,12 @@ Homecoming. Its reason was that past misses "do not all lean the same way", but 
 on staff and then food. **Result:** the crowd came in 5.5% above the forecast, about half the buffer. There were
 no long lines and only 2 sellouts, but the buffer cost about $5,200 net. The agent's number was closer than we
 assumed.
+
+**We corrected Claude: Miami was Homecoming, not bad data** (D26). While setting up the project, Claude treated
+the Miami 2025 game as incorrect data and was going to remove it, because its reported attendance (35,074) is
+above the 33,200 seats. We knew the game: it was Homecoming, and reported attendance counts tickets, which can
+exceed seats. We kept and flagged it (D8), marked it as Homecoming in the game-week file (D14), and it became one
+of our two test games. The original exchange is not in the run logs; D26 records our account of it.
 
 **The agents' mistakes, and how they were caught:**
 
@@ -291,8 +298,9 @@ records either way (section 4).
     steps described in section 3;
     - test the dashboard through the Chrome DevTools MCP server;
     - set up the cloud bonus (database copy, dashboard changes, GitHub push and the live-app check), each write after our yes.
-    - after the presentation, make two dashboard changes we chose (D23: the game picker, after our friend's test;
-    D24: folding the checker notes on decided plans; D25: no red error boxes), check them, and update this report.
+    - after the presentation, make three dashboard changes we chose (D23: the game picker, after our friend's test;
+    D24: folding the checker notes on decided plans; D25: no red error boxes), check them, and update this report;
+    - record, from our account, how we corrected Claude about the Miami game (D26), and add it to this report.
 - **Decisions were ours.** They are recorded in `decisions.md`, with who decided each one. Where Claude proposed
   something, the entry says so (e.g. D16). Where we overruled or corrected an agent, it is listed under "Times we
   overruled or corrected an agent".

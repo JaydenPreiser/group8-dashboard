@@ -233,6 +233,17 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
    - The draft stopped on reported attendance above 33,200. The first real pull had 7 games above that (max 35,569).
    - Changed to flag 33,200–40,000 and stop only above 40,000 (who wrote the first draft was not recorded).
 
+**We corrected Claude with what we knew about the games**
+
+10. **Claude wanted to remove the Miami 2025 game as bad data; it was Homecoming** (set-up, 1 Dec; see D26).
+   - What Claude did: while setting up the project, Claude treated Miami (1 Nov 2025) as incorrect data and was going
+     to remove the game completely. Its reported attendance, 35,074, is above the 33,200 seats.
+   - How we caught it: we knew the game. It was SMU's Homecoming, and reported attendance counts tickets, which can
+     exceed seats. We told Claude it was wrong.
+   - What we did: kept the game, flagged and not removed (`data/clean/data_flags.csv`: "Reported 35,074 > 33,200 seats.
+     Kept: counts tickets, not seats."); rule 2 now flags 33,200–40,000 (D8); the Miami game-week file was rebuilt with
+     `special_event = Homecoming` (D14). Miami then became one of our two test games.
+
 *For the presentation, the strongest pair is probably #1 (we overruled an agent, with the outcome scored) and #7
 (a mistake an agent-built part made, caught by the MCP server). Each of you could take one.*
 
@@ -350,3 +361,23 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
   yellow note instead of red. No message was removed.
 - Checked: no `st.error` left in `app/app.py`; `work/tests/test_dashboard.py` all 6 pages ok; on the plan, Food order
   and Staffing pages, no red box for either game.
+
+## D26: Keep the Miami 2025 game; it was Homecoming, not bad data  (2026-12-01; recorded 2026-12-02 from Jayden's account, Rinor & Jayden)
+- What happened: while we were setting up the project, Claude thought the Miami 2025 game (1 Nov 2025) was incorrect
+  data and was going to remove it completely. Its reported attendance, 35,074, is above Ford Stadium's 33,200 seats,
+  and it was higher than the games around it.
+- How we caught it: we knew the game. It was SMU's Homecoming, which draws a bigger crowd, and reported attendance
+  counts tickets, not seats, so it can be above capacity. We told Claude it was wrong.
+- Options: (a) remove the game as bad data; (b) keep it and flag it.
+- Choice: **(b)**. The game is real, and removing it would have thrown away one of the biggest crowds in the data
+  and our Homecoming test game.
+- What changed because of it:
+  - The game is kept and flagged, not removed (`data/clean/data_flags.csv`: "Reported 35,074 > 33,200 seats. Kept:
+    counts tickets, not seats.").
+  - Attendance between 33,200 and 40,000 is flagged, not stopped (D8, CLAUDE.md rule 2).
+  - The Miami game-week file was rebuilt with `special_event = Homecoming` before anything used it (D14), and the
+    dashboard and checker say Homecoming is not in any model.
+  - Miami became one of our two held-out test games (D12), and the run where we overruled the forecast agent
+    (D18; "Times we overruled or corrected an agent", item 1).
+- Evidence: D8, D14, the Miami line in `data/clean/data_flags.csv`. Note: the original conversation with Claude is not
+  in the run logs; this entry records our account of it, written on 2 Dec.
