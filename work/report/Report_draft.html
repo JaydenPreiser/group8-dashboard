@@ -92,8 +92,8 @@ locations), and a season of running it next to her own plan before she relies on
 <h2>2. The dashboard</h2>
 <p><code>streamlit run app/app.py</code> → http://localhost:8501. Six pages: This game's plan · Crowd forecast · Food order ·
 Staffing · Approve a plan · How did it do?</p>
-<p><img alt="This game's plan, Miami" src="../screenshots/design_changes/after_plan_miami.png" /></p>
-<p><em>The first page, Miami. Screenshot by the Chrome DevTools MCP server after the design fixes.</em></p>
+<p><img alt="This game's plan, Miami" src="../screenshots/design_changes/nav_fix_plan_miami_cloud.png" /></p>
+<p><em>The first page, Miami, in the cloud app after the navigation fix (D23): "Which game?" at the top, "How to use this" in the sidebar. Screenshot by the Chrome DevTools MCP server, 2 Dec 2026.</em></p>
 <p>How it meets each element of requirement 5:</p>
 <table>
 <thead>
@@ -141,7 +141,9 @@ confused them was getting around the app, mostly switching between games. The ga
 away from the page it controls, and the chosen game could change back to the newest one when moving between pages.
 What we changed: a "Which game?" picker now sits at the top of each plan page, the chosen game stays the same on
 every page, and the sidebar opens with a three-step "How to use this" note (D23). We checked the fix with
-<code>work/tests/test_dashboard.py</code>; we did not re-test it with the same person.</p>
+<code>work/tests/test_dashboard.py</code>, then in the live cloud app with the Chrome DevTools MCP server: we picked East Texas A&amp;M,
+opened Food order, then Approve, then the plan page, and East Texas A&amp;M stayed picked throughout (before the fix it went back
+to Miami). We did not re-test it with the same person.</p>
 <hr />
 <h2>3. How it's built</h2>
 <p><img alt="How one run works" src="diagram.png" /></p>

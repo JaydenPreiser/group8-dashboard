@@ -321,5 +321,7 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
   and keep the choice. Choice: **move it**. "Which game?" now sits at the top of each plan page, the chosen game is
   kept (by run id) on every page, the sidebar opens by default, and it has a three-step "How to use this" note.
 - Checked: `work/tests/test_dashboard.py` (all 6 pages load), and picking East Texas A&M then opening Food order and
-  Staffing still shows East Texas A&M. The friend's feedback was general ("navigation"), so we did not test the
+  Staffing still shows East Texas A&M. After the push, the same check in the live cloud app with the Chrome DevTools MCP
+  server (East Texas A&M → Food order → Approve → plan page: still East Texas A&M); new screenshot
+  `work/screenshots/design_changes/nav_fix_plan_miami_cloud.png`. The friend's feedback was general ("navigation"), so we did not test the
   fix with them again.
