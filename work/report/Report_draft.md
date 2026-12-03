@@ -283,9 +283,9 @@ records either way (section 4).
 - **Approve is view-only online** (D22): an approval there would only change a temporary copy on Streamlit's
   server. The manager approves on the planning laptop; then the copy script runs after a person says yes.
 
-![The live app, signed out](../screenshots/cloud_app_2026-12-02.png)
+![The live app, signed out](../screenshots/cloud_app_2026-12-02_after_D25_cropped.png)
 
-*The live app at group8-dashboard.streamlit.app, opened signed out, reading the class database.*
+*The live app, signed out, reading the class database, after the D23 to D25 changes (re-checked 2 Dec 2026: same figures, no error boxes).*
 
 ---
 
