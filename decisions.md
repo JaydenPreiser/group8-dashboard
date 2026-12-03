@@ -310,3 +310,16 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
   failed (the class server requires a primary key on every table); fixed by adding a row-number key `_row`.
   Checked signed out with the Chrome DevTools MCP server: all 6 pages, Miami figures match the run
   (`work/screenshots/cloud_app_2026-12-02.png`). Commits use a GitHub noreply address, so no personal email is public.
+
+## D23: Outside user test, and moving the game picker  (2026-12-02, Jayden)
+- Test: a friend outside the team used the cloud link (https://group8-dashboard.streamlit.app/) with no help.
+  They could easily say how much food to order and how many workers to schedule for each game. The one confusing
+  part was getting around the app, especially switching between games.
+- Cause in the code: the "Game" dropdown sat in the sidebar, away from the page it controls, and the Approve and
+  "How did it do?" pages have no picker, so the chosen game could change back to the newest one when moving between pages.
+- Options: leave it and explain it in the report; put the game on its own page; or move the picker onto the page
+  and keep the choice. Choice: **move it**. "Which game?" now sits at the top of each plan page, the chosen game is
+  kept (by run id) on every page, the sidebar opens by default, and it has a three-step "How to use this" note.
+- Checked: `work/tests/test_dashboard.py` (all 6 pages load), and picking East Texas A&M then opening Food order and
+  Staffing still shows East Texas A&M. The friend's feedback was general ("navigation"), so we did not test the
+  fix with them again.

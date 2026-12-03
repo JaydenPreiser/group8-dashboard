@@ -85,7 +85,15 @@ you"), because CLAUDE.md rule 8 says conflicts left after round 3 go to the mana
 **Testing it.** We tested the dashboard with the Chrome DevTools MCP server as the manager would use it
 (`work/tests/dashboard_test_2026-12-01.md`). It found seven problems; the biggest was that the checker agent's
 own conflicts never reached the page. We fixed five of them and kept before/after screenshots
-(`work/screenshots/design_changes/`, D19). The dashboard has not yet been tested by someone outside the team.
+(`work/screenshots/design_changes/`, D19).
+
+**Tested by someone outside the team.** A friend used the cloud link with no help from us. They could easily
+answer the manager's question: how much food to order and how many workers to schedule for each game. What
+confused them was getting around the app, mostly switching between games. The game dropdown sat in the sidebar,
+away from the page it controls, and the chosen game could change back to the newest one when moving between pages.
+What we changed: a "Which game?" picker now sits at the top of each plan page, the chosen game stays the same on
+every page, and the sidebar opens with a three-step "How to use this" note (D23). We checked the fix with
+`work/tests/test_dashboard.py`; we did not re-test it with the same person.
 
 ---
 

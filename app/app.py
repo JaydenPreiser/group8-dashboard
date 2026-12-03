@@ -20,7 +20,8 @@ RUNS = ROOT / "work" / "runs"
 CONFIG = json.loads((ROOT / "planning_config.json").read_text(encoding="utf-8"))
 TARGET = CONFIG["peak_wait_target_min"]
 
-st.set_page_config(page_title="Game-Day Planner · Ford Stadium", page_icon="🏈", layout="wide")
+st.set_page_config(page_title="Game-Day Planner · Ford Stadium", page_icon="🏈", layout="wide",
+                   initial_sidebar_state="expanded")
 
 
 # ------------------------------------------------------------------ data
@@ -184,7 +185,14 @@ def pick_game():
         st.stop()
     status_word = {"approved": "approved", "rejected": "rejected", "waiting": "waiting for approval"}
     labels = [f"{nice_date(p[2])} vs {p[3]} ({status_word.get(p[4], p[4])})" for p in plans]
-    i = st.sidebar.selectbox("Game", range(len(plans)), format_func=lambda k: labels[k])
+    # The picker sits at the top of the page (not the sidebar) and the chosen game is kept by run id in
+    # session state, so it stays the same when the manager moves between pages (outside user test, D23).
+    ids = [p[1] for p in plans]
+    keep = st.session_state.get("game_run")
+    start = ids.index(keep) if keep in ids else 0
+    i = st.selectbox("Which game?", range(len(plans)), index=start, format_func=lambda k: labels[k],
+                     help="The game you pick stays picked on every page.")
+    st.session_state["game_run"] = ids[i]
     return load_plan(plans[i])
 
 
@@ -475,6 +483,9 @@ PAGES = [(page_plan, "This game's plan", "🏈", "plan"), (page_forecast, "Crowd
          (page_food, "Food order", "🌭", "food"), (page_staff, "Staffing", "🧑‍🍳", "staff"),
          (page_approve, "Approve a plan", "✅", "approve"), (page_results, "How did it do?", "📊", "results")]
 nav = st.navigation([st.Page(f, title=t, icon=i, url_path=u, default=(u == START)) for f, t, i, u in PAGES])
+st.sidebar.markdown("**How to use this**\n1. Pick the game at the top of the page.\n"
+                    "2. Start on *This game's plan* for the totals.\n"
+                    "3. *Food order* and *Staffing* give the detail by stand.")
 st.sidebar.caption("SMU Hospitality · Gerald J. Ford Stadium")
 st.sidebar.caption("Data: class cloud database" if CLOUD else "Data: local database")
 nav.run()
