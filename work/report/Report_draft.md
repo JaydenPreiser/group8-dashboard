@@ -57,9 +57,9 @@ locations), and a season of running it next to her own plan before she relies on
 `streamlit run app/app.py` → http://localhost:8501. Six pages: This game's plan · Crowd forecast · Food order ·
 Staffing · Approve a plan · How did it do?
 
-![This game's plan, Miami](../screenshots/design_changes/nav_fix_plan_miami_cloud.png)
+![This game's plan, Miami](../screenshots/design_changes/checker_fold_plan_miami.png)
 
-*The first page, Miami, in the cloud app after the navigation fix (D23): "Which game?" at the top, "How to use this" in the sidebar. Screenshot by the Chrome DevTools MCP server, 2 Dec 2026.*
+*The first page, Miami, after the last two changes: "Which game?" at the top and "How to use this" in the sidebar (D23); the checker's open conflict is now a one-line note, with the details folded at the bottom of the page (D24). Screenshot by the Chrome DevTools MCP server, 2 Dec 2026, reading the class database.*
 
 How it meets each element of requirement 5:
 
@@ -71,10 +71,13 @@ How it meets each element of requirement 5:
 | **A chart or table that answers the question** | "What each stand needs" table (workers, items, busiest line, sell-out chance per stand); the order sheet on *Food order*; workers by stand on *Staffing*; the crowd chart on *Crowd forecast*. |
 | **What the data cannot tell her** | A box on the first page, e.g. "Homecoming: no past game in our data is marked as Homecoming…", "The sales history is generated for this project…", "The plan covers 8 representative stands, not all 130." |
 
-The checker's open conflicts and warnings also appear on the first page and the Approve page ("Checker notes for
-you"), because CLAUDE.md rule 8 says conflicts left after round 3 go to the manager.
+The checker's open conflicts and warnings also reach the manager, because CLAUDE.md rule 8 says conflicts left after
+round 3 go to her. While a plan waits for approval they are shown in full on the first page and the Approve page
+("Checker notes for you"). Once she has approved or rejected it, they fold into one closed section at the bottom of the
+first page ("Checker notes: 1 open conflict, 7 warnings, reviewed before this plan was approved"), with a one-line note
+under the approval. Nothing is removed, but a decided plan no longer reads like an error page (D24).
 
-![Crowd forecast, Miami](../screenshots/design_changes/after_forecast_miami.png)
+![Crowd forecast, Miami](../screenshots/design_changes/after_forecast_miami_cropped.png)
 
 *Crowd forecast: each dot is a past home game; the red bar is this game's likely range.*
 
@@ -157,9 +160,9 @@ scans.
 - Scripts stop on blank required fields, negative prices or quantities, attendance below 0 or above 40,000, and
   dates that do not parse, and name the file, row and field (rule 2).
 - **Flagged, not stopped** (13 flags in `data_flags`):
-  - 7 games reported above 33,200 seats (up to 35,569). Real, because tickets can exceed seats (D8).
-  - 2 games in 2023 with the same 21,490. Checked against box scores; both real (D9).
-  - The 4 games of 2020 (capped at 7,898 by COVID limits) are left out of training but kept in the database (D9).
+    - 7 games reported above 33,200 seats (up to 35,569). Real, because tickets can exceed seats (D8).
+    - 2 games in 2023 with the same 21,490. Checked against box scores; both real (D9).
+    - The 4 games of 2020 (capped at 7,898 by COVID limits) are left out of training but kept in the database (D9).
 - The load is all-or-nothing: one bad row and nothing is loaded.
 
 **How we know the figures are right:**
@@ -282,16 +285,18 @@ records either way (section 4).
 
 - **Claude Code** (Anthropic, model Claude Opus 5.5) was used by both of us, working together on one laptop in the
   same sessions (D21), to:
-  - write the scripts, the generator, the agent and skill files, and the dashboard, from our instructions and decisions;
-  - run the `/plan-game` workflow, in which four Claude subagents (forecast, food, staff, checker) did the planning
+    - write the scripts, the generator, the agent and skill files, and the dashboard, from our instructions and decisions;
+    - run the `/plan-game` workflow, in which four Claude subagents (forecast, food, staff, checker) did the planning
     steps described in section 3;
-  - test the dashboard through the Chrome DevTools MCP server;
-  - set up the cloud bonus (database copy, dashboard changes, GitHub push and the live-app check), each write after our yes.
+    - test the dashboard through the Chrome DevTools MCP server;
+    - set up the cloud bonus (database copy, dashboard changes, GitHub push and the live-app check), each write after our yes.
+    - after the presentation, make two dashboard changes we chose (D23: the game picker, after our friend's test;
+    D24: folding the checker notes on decided plans), check them, and update this report.
 - **Decisions were ours.** They are recorded in `decisions.md`, with who decided each one. Where Claude proposed
   something, the entry says so (e.g. D16). Where we overruled or corrected an agent, it is listed under "Times we
   overruled or corrected an agent".
 - **This report** was drafted by Claude Code from the project files (run logs, scores, `decisions.md`, test notes),
   and reviewed by both of us. Claude Code also filled in the final missing lines (time saved, outside testing,
-  cloud bonus, this statement) at our request. The diagram was drawn by Claude Code.
+  cloud bonus, the D23 and D24 changes, this statement) at our request. The diagram was drawn by Claude Code.
 - **The synthesis** was written by us without AI.
 - No other AI tools were used.

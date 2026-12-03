@@ -228,16 +228,33 @@ def status_banner(p, n_open=0):
         if p["decision"] == "waiting":
             st.warning(f"The checker could not clear {what} in {p['checker_rounds']} rounds. Read **Checker notes for you** below before approving.")
         else:
-            st.warning(f"The checker left {what} open after {p['checker_rounds']} rounds. They were on the table when this plan "
-                       f"was {p['decision']}; see **Checker notes for you** below.")
+            # Already decided: the open items were reviewed then, so a short note is enough (D24).
+            st.caption(f"The checker left {what} open after {p['checker_rounds']} rounds; the manager saw "
+                       f"{'it' if n_open == 1 else 'them'} before this plan was {p['decision']}. Details are under "
+                       f"**Checker notes** at the bottom of the page.")
 
 
-def checker_notes(data):
-    """Everything the checker raised for the manager: the agent's open conflicts and warnings, then the rule check."""
+def checker_notes(data, folded=False):
+    """Everything the checker raised for the manager: the agent's open conflicts and warnings, then the rule check.
+
+    folded=True (a plan already approved or rejected) puts it all in one closed section: nothing is dropped,
+    because CLAUDE.md rule 8 says open conflicts reach the manager, but it no longer crowds the page (D24).
+    """
     p = data["plan"]
     review = checker_review(data["run_dir"], p["checker_rounds"])
     script = data["findings"]
     if not (review["conflicts"] or review["warnings"] or len(script)):
+        return
+    if folded:
+        n_c, n_w = len(review["conflicts"]), len(review["warnings"]) + len(script)
+        parts = ([f"{n_c} open conflict{'s' if n_c != 1 else ''}"] if n_c else []) +                 ([f"{n_w} warning{'s' if n_w != 1 else ''}"] if n_w else [])
+        with st.expander(f"Checker notes: {', '.join(parts)}, reviewed before this plan was {p['decision']}"):
+            for c in review["conflicts"]:
+                st.markdown(f"**Open conflict: {md_safe(c['title'])}** {md_safe(c['details'])}")
+            for w in review["warnings"]:
+                st.markdown(f"**{md_safe(w['title'])}** {md_safe(w['details'])}")
+            for f in script.itertuples():
+                st.markdown(f"**Rule check:** {md_safe(plain(f.what))}")
         return
     st.subheader("Checker notes for you")
     for c in review["conflicts"]:
@@ -287,8 +304,12 @@ def page_plan():
     }).sort_values("Items to order", ascending=False)
     st.dataframe(t, hide_index=True, width="stretch")
 
-    checker_notes(data)
-    cannot_tell(p)
+    if p["decision"] == "waiting":
+        checker_notes(data)
+        cannot_tell(p)
+    else:
+        cannot_tell(p)
+        checker_notes(data, folded=True)
     data_footer(p)
 
 

@@ -325,3 +325,19 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
   server (East Texas A&M → Food order → Approve → plan page: still East Texas A&M); new screenshot
   `work/screenshots/design_changes/nav_fix_plan_miami_cloud.png`. The friend's feedback was general ("navigation"), so we did not test the
   fix with them again.
+
+## D24: Fold the checker notes on plans already decided  (2026-12-02, Jayden)
+- Problem: the Miami plan page (approved) opened with a yellow "conflict left open" box, then a red "Open conflict" box
+  and seven warnings in the middle of the page. They looked like errors in a plan that was already approved, and most of
+  them are about the agents' notes files (R2 is a miscount in the food notes; W8 is a blank column), not the numbers.
+- Options: (a) delete the checker items from the page; (b) delete only the "record-keeping" ones; (c) keep them all but
+  fold them away once the plan is decided.
+- Choice: **(c)**. (a) would break CLAUDE.md rule 8 (conflicts left after round 3 go to the manager) and undo D19.
+  (b) needs a rule for which checker items "matter", which would be our judgment overriding the checker's.
+  Folding keeps the full record one click away and removes the alarm from a plan the manager has already decided.
+- What changed (`app/app.py`, display only; the run files and database are unchanged): on an approved or rejected plan the
+  yellow box becomes a one-line note under the approval, and the conflicts, warnings and rule check go into one closed
+  section, "Checker notes: 1 open conflict, 7 warnings, reviewed before this plan was approved", below "What this plan
+  cannot tell you". A plan still waiting for approval shows everything in full, as before.
+- Checked: `work/tests/test_dashboard.py` all 6 pages ok; on Miami, no red or yellow boxes remain and the closed section
+  lists all 8 items.
