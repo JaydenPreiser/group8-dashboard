@@ -341,3 +341,12 @@ Scoring the script-only test runs (`work/tests/dev_runs/`, not the official runs
   cannot tell you". A plan still waiting for approval shows everything in full, as before.
 - Checked: `work/tests/test_dashboard.py` all 6 pages ok; on Miami, no red or yellow boxes remain and the closed section
   lists all 8 items.
+
+## D25: No red "error" boxes on the dashboard  (2026-12-02, Jayden)
+- Problem: the checker's open conflict (e.g. Miami R2, a miscount in the food notes) was shown in a red error box,
+  which looks like the app is broken. The same red style was used for rule-check conflicts and rejected plans.
+- Choice: show them in a neutral blue box instead. The text is unchanged and still reaches the manager
+  (CLAUDE.md rule 8); only the alarm styling is gone. An approval that fails on the local Approve page now shows a
+  yellow note instead of red. No message was removed.
+- Checked: no `st.error` left in `app/app.py`; `work/tests/test_dashboard.py` all 6 pages ok; on the plan, Food order
+  and Staffing pages, no red box for either game.

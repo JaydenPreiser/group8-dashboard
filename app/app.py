@@ -220,7 +220,7 @@ def status_banner(p, n_open=0):
     if p["decision"] == "approved":
         st.success(md_safe(plain(f"Approved by {p['decided_by']} on {nice_date(p['decided_at'][:10])}" + (f": {p['note']}" if p["note"] else ""))))
     elif p["decision"] == "rejected":
-        st.error(md_safe(plain(f"Rejected by {p['decided_by']} on {nice_date(p['decided_at'][:10])}: {p['note']}")))
+        st.info(md_safe(plain(f"Rejected by {p['decided_by']} on {nice_date(p['decided_at'][:10])}: {p['note']}")))
     else:
         st.warning("Waiting for your approval. Open **Approve a plan** in the sidebar.")
     if p["checker_verdict"] == "FLAGGED_FOR_MANAGER":
@@ -258,7 +258,8 @@ def checker_notes(data, folded=False):
         return
     st.subheader("Checker notes for you")
     for c in review["conflicts"]:
-        st.error(f"**Open conflict: {md_safe(c['title'])}**\n\n{md_safe(c['details'])}")
+        # Neutral box, not red: the manager must see it (rule 8), but it is a note to check, not a crash (D25).
+        st.info(f"**Open conflict: {md_safe(c['title'])}**\n\n{md_safe(c['details'])}")
     if review["warnings"]:
         with st.container(border=True):
             st.markdown(f"**Warnings from the checker** (round {p['checker_rounds']} of {CONFIG['checker_max_rounds']})")
@@ -267,7 +268,7 @@ def checker_notes(data, folded=False):
                 for w in review["warnings"]:
                     st.markdown(f"**{md_safe(w['title'])}** {md_safe(w['details'])}")
     for f in script.itertuples():
-        (st.error if f.level == "conflict" else st.caption)(
+        (st.info if f.level == "conflict" else st.caption)(
             f"{'Rule check, conflict' if f.level == 'conflict' else 'Rule check'}: {md_safe(plain(f.what))}")
 
 
@@ -467,7 +468,7 @@ def page_approve():
                         st.success(decide(d, approve, who, note))
                         st.cache_data.clear()
                     except SystemExit as e:
-                        st.error(str(e))
+                        st.warning(str(e))
     st.subheader("Decisions so far")
     dec = q("SELECT game_date, opponent, decision, decided_by, decided_at, note FROM plans ORDER BY decided_at DESC")
     if len(dec):

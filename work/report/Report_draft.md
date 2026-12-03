@@ -75,7 +75,8 @@ The checker's open conflicts and warnings also reach the manager, because CLAUDE
 round 3 go to her. While a plan waits for approval they are shown in full on the first page and the Approve page
 ("Checker notes for you"). Once she has approved or rejected it, they fold into one closed section at the bottom of the
 first page ("Checker notes: 1 open conflict, 7 warnings, reviewed before this plan was approved"), with a one-line note
-under the approval. Nothing is removed, but a decided plan no longer reads like an error page (D24).
+under the approval. Nothing is removed, but a decided plan no longer reads like an error page (D24). No message on the dashboard uses a red error box: open conflicts and rejected
+plans are shown in a neutral box, so they read as notes to check, not as a broken app (D25).
 
 ![Crowd forecast, Miami](../screenshots/design_changes/after_forecast_miami_cropped.png)
 
@@ -291,12 +292,12 @@ records either way (section 4).
     - test the dashboard through the Chrome DevTools MCP server;
     - set up the cloud bonus (database copy, dashboard changes, GitHub push and the live-app check), each write after our yes.
     - after the presentation, make two dashboard changes we chose (D23: the game picker, after our friend's test;
-    D24: folding the checker notes on decided plans), check them, and update this report.
+    D24: folding the checker notes on decided plans; D25: no red error boxes), check them, and update this report.
 - **Decisions were ours.** They are recorded in `decisions.md`, with who decided each one. Where Claude proposed
   something, the entry says so (e.g. D16). Where we overruled or corrected an agent, it is listed under "Times we
   overruled or corrected an agent".
 - **This report** was drafted by Claude Code from the project files (run logs, scores, `decisions.md`, test notes),
   and reviewed by both of us. Claude Code also filled in the final missing lines (time saved, outside testing,
-  cloud bonus, the D23 and D24 changes, this statement) at our request. The diagram was drawn by Claude Code.
+  cloud bonus, the D23 to D25 changes, this statement) at our request. The diagram was drawn by Claude Code.
 - **The synthesis** was written by us without AI.
 - No other AI tools were used.
